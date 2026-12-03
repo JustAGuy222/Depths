@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dh2i81rh1g50i"]
+
+[ext_resource type="Texture2D" uid="uid://k48coavn6mym" path="res://Assets/Particles/bubble.png" id="1_tynyd"]
+
+[sub_resource type="Curve" id="Curve_ya6mu"]
+_data = [Vector2(0, 0.442029), 0.0, 0.0, 0, 0, Vector2(0.07473309, 1), 0.0, 0.0, 0, 0, Vector2(0.32028472, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[node name="bubble_explosion" type="CPUParticles2D" unique_id=1358003310]
+amount = 10
+texture = ExtResource("1_tynyd")
+lifetime = 2.0
+explosiveness = 1.0
+randomness = 0.01
+emission_shape = 3
+emission_rect_extents = Vector2(4, 2)
+spread = 180.0
+gravity = Vector2(0, -2)
+initial_velocity_min = 9.0
+initial_velocity_max = 9.0
+angle_min = -20.0
+angle_max = 20.0
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+scale_amount_curve = SubResource("Curve_ya6mu")

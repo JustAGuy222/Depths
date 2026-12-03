@@ -1,0 +1,264 @@
+[gd_scene format=3 uid="uid://bid12sqd3y07c"]
+
+[ext_resource type="Script" uid="uid://cuhmgakuo18al" path="res://Scripts/player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://ds7kfgptm7rff" path="res://Assets/minirov.png" id="2_fkybt"]
+[ext_resource type="Script" uid="uid://cvlxp681n4asl" path="res://Scripts/player_camera.gd" id="2_x3wgy"]
+[ext_resource type="Script" uid="uid://cfewa8spxi70d" path="res://Scripts/scanner.gd" id="3_i3pqv"]
+[ext_resource type="Script" uid="uid://lhv33jrago3w" path="res://Scripts/point_light_toward_mouse.gd" id="4_fkybt"]
+[ext_resource type="Texture2D" uid="uid://dl7e1smp347yl" path="res://Assets/point_light.png" id="5_x3wgy"]
+[ext_resource type="PackedScene" uid="uid://h717ot7ity51" path="res://Scenes/Particles/bubbles.tscn" id="7_3smsa"]
+[ext_resource type="Texture2D" uid="uid://cipiu6333i3xt" path="res://Assets/minirov_crushed.png" id="8_8erm5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(26, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1dyu2"]
+size = Vector2(26, 19)
+
+[sub_resource type="Animation" id="Animation_f1ek2"]
+resource_name = "Death"
+length = 6.8333335
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.9000001, 2.1, 6.833333),
+"transitions": PackedFloat32Array(1, 0.27739242, 2.0000007, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.17420676, 2.528684]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.9000001, 2.1, 6.833333),
+"transitions": PackedFloat32Array(1, 0.7320437, 2.0000007, 1),
+"update": 0,
+"values": [Vector2(0, -0.9999924), Vector2(0, -0.9999924), Vector2(3.5527137e-15, -4), Vector2(12.000001, 89)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera2D:zoom")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.9, 2.0333333),
+"transitions": PackedFloat32Array(0.49999997, 1e-05, 1),
+"update": 0,
+"values": [Vector2(4.5, 4.5), Vector2(5, 5), Vector2(4.5, 4.5)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Light/PointLight2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.39999995, 0.46666667, 0.5666666),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sprite2D:texture")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("2_fkybt"), ExtResource("8_8erm5")]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.9),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"after_player_crushed"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_3smsa"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -0.9999924)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Light/PointLight2D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera2D:zoom")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(4.5, 4.5)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sprite2D:texture")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_fkybt")]
+}
+
+[sub_resource type="Animation" id="Animation_8erm5"]
+resource_name = "Spawn"
+length = 2.0666666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.9),
+"transitions": PackedFloat32Array(0.40612617, 1),
+"update": 0,
+"values": [Vector2(0, -89), Vector2(0, -0.9999924)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Light/PointLight2D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335, 1.8333334, 1.9333334, 2.0333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f1ek2"]
+_data = {
+&"Death": SubResource("Animation_f1ek2"),
+&"RESET": SubResource("Animation_3smsa"),
+&"Spawn": SubResource("Animation_8erm5")
+}
+
+[node name="Player" type="CharacterBody2D" unique_id=1357650271 node_paths=PackedStringArray("Sprite", "Camera", "HeatDetector", "BurnTimer")]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_onrkg")
+Sprite = NodePath("Sprite2D")
+Camera = NodePath("Camera2D")
+HeatDetector = NodePath("HeatDetector")
+BurnTimer = NodePath("BurnTimer")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1590750196]
+zoom = Vector2(4.5, 4.5)
+limit_left = -4200
+limit_top = -1200
+limit_right = 4104
+limit_bottom = 120
+position_smoothing_enabled = true
+script = ExtResource("2_x3wgy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1517700681]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_ya6mu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=405731295]
+light_mask = 2
+position = Vector2(0, -0.9999924)
+scale = Vector2(0.9411766, 0.9090909)
+texture = ExtResource("2_fkybt")
+
+[node name="Scanner" type="Area2D" parent="." unique_id=209037482 node_paths=PackedStringArray("Light")]
+position = Vector2(4, 0)
+rotation = 3.1233776
+collision_layer = 0
+monitorable = false
+script = ExtResource("3_i3pqv")
+Light = NodePath("../Light/PointLight2D")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Scanner" unique_id=1419917509]
+position = Vector2(0, -2)
+rotation = -3.1415927
+polygon = PackedVector2Array(-7, -5.9604645e-07, -6.9999995, -5.000001, -70, -28.000006, -70, 25.999994)
+
+[node name="Light" type="Node2D" parent="." unique_id=1764355103]
+position = Vector2(4, 0)
+rotation = 3.1233776
+script = ExtResource("4_fkybt")
+
+[node name="PointLight2D" type="PointLight2D" parent="Light" unique_id=1959492551]
+visible = false
+position = Vector2(48.999996, 2.3841858e-07)
+rotation = 1.56179
+scale = Vector2(0.20597145, 0.18391977)
+texture = ExtResource("5_x3wgy")
+
+[node name="HeatDetector" type="Area2D" parent="." unique_id=881750858]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HeatDetector" unique_id=1540480502]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_1dyu2")
+
+[node name="BurnTimer" type="Timer" parent="." unique_id=1879752941]
+wait_time = 2.0
+
+[node name="Bubbles" parent="." unique_id=1358003310 instance=ExtResource("7_3smsa")]
+position = Vector2(15, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=50063472]
+libraries/ = SubResource("AnimationLibrary_f1ek2")
+
+[connection signal="timeout" from="BurnTimer" to="." method="_on_burn_timer_timeout"]

@@ -1,0 +1,44 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://1jvyo2twprt"]
+
+[ext_resource type="Texture2D" uid="uid://0th0qq31o3mc" path="res://Assets/Creatures/silky_jelly.png" id="1_ciy8h"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ciy8h"]
+atlas = ExtResource("1_ciy8h")
+region = Rect2(0, 0, 16, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1i0hh"]
+atlas = ExtResource("1_ciy8h")
+region = Rect2(16, 0, 16, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ve3lc"]
+atlas = ExtResource("1_ciy8h")
+region = Rect2(32, 0, 16, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3obba"]
+atlas = ExtResource("1_ciy8h")
+region = Rect2(0, 0, 16, 11)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ciy8h")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1i0hh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ve3lc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3obba")
+}],
+"loop": 0,
+"name": &"swim",
+"speed": 8.0
+}]

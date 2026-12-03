@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://2w4ywycrel65"]
+
+[ext_resource type="Texture2D" uid="uid://b4gl2a6md1jq1" path="res://Assets/Fauna/bubblegum_coral.png" id="1_a0omq"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_4gwn2"]
+[ext_resource type="Resource" uid="uid://bb0dq7qvufuyv" path="res://Creatures/Profiles/bubblegum_coral_profile.tres" id="3_a0omq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(36, 31)
+
+[node name="bubblegum_coral" type="Node2D" unique_id=1229444098]
+position = Vector2(0, -10)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=718789285]
+position = Vector2(0, 0.5)
+texture = ExtResource("1_a0omq")
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_4gwn2")]
+profile = ExtResource("3_a0omq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=581017067]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_ya6mu")

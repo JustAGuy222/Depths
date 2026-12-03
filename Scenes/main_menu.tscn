@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://lc4kgs4hh64u"]
+
+[ext_resource type="Texture2D" uid="uid://6awgs1dya3l6" path="res://Assets/GUI/main_menu_sidebar.png" id="1_1ehe0"]
+[ext_resource type="Texture2D" uid="uid://pj1cqx2m57ir" path="res://Assets/GUI/play_button.png" id="3_ce3w2"]
+[ext_resource type="Texture2D" uid="uid://bi7la3cqcbbij" path="res://Assets/GUI/depths_logo.png" id="3_n45e2"]
+[ext_resource type="Texture2D" uid="uid://6gqufoj81mmj" path="res://Assets/GUI/play_button_hover.png" id="4_n45e2"]
+[ext_resource type="Script" uid="uid://csmvxh0rcbvpm" path="res://Scripts/play_button.gd" id="5_cp0ys"]
+[ext_resource type="Texture2D" uid="uid://df1fafu78qv4i" path="res://Assets/GUI/moonrise.png" id="5_n45e2"]
+[ext_resource type="Script" uid="uid://yuwjt66k4qkq" path="res://Scripts/moonrise_effects.gd" id="6_opfnp"]
+[ext_resource type="PackedScene" uid="uid://c4u06hrvdpu7o" path="res://Scenes/transition.tscn" id="6_yhxw7"]
+
+[sub_resource type="Gradient" id="Gradient_opfnp"]
+offsets = PackedFloat32Array(0, 0.5948617)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ya6mu"]
+gradient = SubResource("Gradient_opfnp")
+
+[sub_resource type="Gradient" id="Gradient_cp0ys"]
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_1dyu2"]
+gradient = SubResource("Gradient_cp0ys")
+
+[sub_resource type="Gradient" id="Gradient_yhxw7"]
+offsets = PackedFloat32Array(0.61857706, 1)
+colors = PackedColorArray(0.6525824, 0.5536922, 1, 0, 0.68816, 0.66240007, 0.92, 0.14901961)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ya6mu"]
+gradient = SubResource("Gradient_yhxw7")
+
+[node name="MainMenu" type="Node2D" unique_id=475032331]
+
+[node name="TransitionTime" type="Timer" parent="." unique_id=1909308550]
+wait_time = 0.5
+one_shot = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1283519830]
+zoom = Vector2(4.5, 4.5)
+limit_enabled = false
+limit_left = -4200
+limit_top = -1200
+limit_right = 4104
+limit_bottom = 120
+
+[node name="MenuAssets" type="Node2D" parent="." unique_id=1252354939]
+
+[node name="MainMenuSidebar" type="Sprite2D" parent="MenuAssets" unique_id=14294357]
+position = Vector2(-59.5, 0)
+scale = Vector2(1.4714288, 1.44)
+texture = ExtResource("1_1ehe0")
+
+[node name="DepthsLogo" type="Sprite2D" parent="MenuAssets" unique_id=646510132]
+position = Vector2(-61, -29.000002)
+scale = Vector2(1.1442307, 1.1212121)
+texture = ExtResource("3_n45e2")
+
+[node name="PlayButton" type="TextureButton" parent="MenuAssets" unique_id=1700742135]
+offset_left = -94.0
+offset_top = 6.0
+offset_right = -27.0
+offset_bottom = 41.0
+texture_normal = ExtResource("3_ce3w2")
+texture_hover = ExtResource("4_n45e2")
+stretch_mode = 0
+script = ExtResource("5_cp0ys")
+transition_scene = ExtResource("6_yhxw7")
+
+[node name="Gradiant" type="Sprite2D" parent="MenuAssets" unique_id=391078675]
+position = Vector2(-98, -0.5)
+scale = Vector2(0.10156252, 145)
+texture = SubResource("GradientTexture1D_ya6mu")
+
+[node name="Moonrise" type="Sprite2D" parent="MenuAssets" unique_id=850611740]
+modulate = Color(0.8066437, 0.81965077, 0.94732803, 1)
+z_index = -1
+position = Vector2(54, 0)
+scale = Vector2(1.6500001, 1.4799999)
+texture = ExtResource("5_n45e2")
+script = ExtResource("6_opfnp")
+
+[node name="ColorRect" type="ColorRect" parent="MenuAssets" unique_id=515289317]
+z_index = -2
+offset_left = -160.0
+offset_top = -88.0
+offset_right = 169.0
+offset_bottom = 96.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="MenuAssets" unique_id=353522324]
+z_index = -1
+offset_left = 118.0
+offset_top = -88.0
+offset_right = 169.0
+offset_bottom = 96.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Gradiant2" type="Sprite2D" parent="MenuAssets" unique_id=1104932575]
+position = Vector2(108.00001, -0.12500262)
+scale = Vector2(0.1796875, 145.74998)
+texture = SubResource("GradientTexture1D_1dyu2")
+
+[node name="Gradiant3" type="Sprite2D" parent="MenuAssets" unique_id=2049006769]
+position = Vector2(-43.750008, 5.364418e-07)
+scale = Vector2(1.0703124, 2.2499998)
+texture = SubResource("GradientTexture2D_ya6mu")
+
+[connection signal="timeout" from="TransitionTime" to="MenuAssets/PlayButton" method="_on_transition_time_timeout"]
+[connection signal="pressed" from="MenuAssets/PlayButton" to="MenuAssets/PlayButton" method="_on_pressed"]

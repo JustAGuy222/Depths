@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dgidyrtwtda04"]
+
+[ext_resource type="Texture2D" uid="uid://2q54aauwm2pk" path="res://Assets/Creatures/yeti_crab.png" id="1_k80jn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqdua"]
+atlas = ExtResource("1_k80jn")
+region = Rect2(0, 0, 14, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m5ukd"]
+atlas = ExtResource("1_k80jn")
+region = Rect2(14, 0, 14, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0cio"]
+atlas = ExtResource("1_k80jn")
+region = Rect2(28, 0, 14, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t4th7"]
+atlas = ExtResource("1_k80jn")
+region = Rect2(42, 0, 14, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k80jn"]
+atlas = ExtResource("1_k80jn")
+region = Rect2(56, 0, 14, 12)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqdua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m5ukd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0cio")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t4th7")
+}],
+"loop": 1,
+"name": &"Walking",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k80jn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

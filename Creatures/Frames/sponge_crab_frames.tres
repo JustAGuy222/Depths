@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bbtsgc2k4ayiv"]
+
+[ext_resource type="Texture2D" uid="uid://0u81qb7g5b0o" path="res://Assets/Creatures/sponge_crab.png" id="1_pxjdw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxjdw"]
+atlas = ExtResource("1_pxjdw")
+region = Rect2(0, 0, 13, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyj6s"]
+atlas = ExtResource("1_pxjdw")
+region = Rect2(13, 0, 13, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mrv5b"]
+atlas = ExtResource("1_pxjdw")
+region = Rect2(26, 0, 13, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ymdg8"]
+atlas = ExtResource("1_pxjdw")
+region = Rect2(13, 0, 13, 10)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxjdw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cyj6s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mrv5b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cyj6s")
+}],
+"loop": 1,
+"name": &"Walking",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ymdg8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

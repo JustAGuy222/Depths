@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://cyof6x86307eg"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_8ldi4"]
+[ext_resource type="Texture2D" uid="uid://cb8oo2d4lldvs" path="res://Assets/Creatures/Profiles/mushroom_soft_coral_icon.png" id="1_j481w"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_7cyae"]
+[ext_resource type="Texture2D" uid="uid://cdlpa12v16yse" path="res://Assets/Creatures/Images/mushroom_soft_coral_image.jpg" id="2_nwj3m"]
+[ext_resource type="Texture2D" uid="uid://dg2l108tuvbq8" path="res://Assets/Creatures/Profiles/mushroom_soft_coral_icon_selected.png" id="4_7cyae"]
+
+[resource]
+script = ExtResource("1_8ldi4")
+name = "Mushroom Soft Coral"
+scientific_name = "Heteropolypus ritteri"
+rarity_image = ExtResource("2_7cyae")
+profile_icon = ExtResource("1_j481w")
+selected_profile_icon = ExtResource("4_7cyae")
+real_image = ExtResource("2_nwj3m")
+image_credit = "https://www.mbari.org"
+animal_type = "Sea Anemones"
+size = "15cm"
+depth = "200m - 1200m"
+habitat = "Twilight and Midnight Zones"
+diet = "Plankton & Small Crustaceans"
+range = "Northeastern Pacific Ocean"
+fun_facts = "[ul]
+The Mushroom Soft Corals spawn year round.
+When scared, the coral emits a soft blue light, it is unknown why it does this.
+[/ul]"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

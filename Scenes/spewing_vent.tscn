@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dp3pbbj6uj4kp"]
+
+[ext_resource type="Texture2D" uid="uid://goi80t8s8nm4" path="res://Assets/depths_terrain_tilemap.png" id="1_5c8un"]
+[ext_resource type="Texture2D" uid="uid://gxi5vtdfhleq" path="res://Assets/Particles/smoke.png" id="2_xk0jb"]
+[ext_resource type="Script" uid="uid://b1lucrotq3n5q" path="res://Scripts/heat_area.gd" id="3_718gk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya6mu"]
+atlas = ExtResource("1_5c8un")
+
+[sub_resource type="Curve" id="Curve_ya6mu"]
+_data = [Vector2(0, 0.28057557), 0.0, 0.0, 0, 0, Vector2(0.13533834, 1), 0.0, 0.0, 0, 0, Vector2(0.65413535, 1), 0.0, 0.0, 0, 0, Vector2(0.9962407, 0.007692337), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(8, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1dyu2"]
+size = Vector2(20, 40)
+
+[node name="SpewingVent" type="Node2D" unique_id=355244985]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1911761727]
+texture = SubResource("AtlasTexture_ya6mu")
+hframes = 20
+vframes = 4
+frame = 44
+
+[node name="Smoke" type="CPUParticles2D" parent="." unique_id=1299745705]
+z_index = -1
+position = Vector2(0, -3)
+amount = 30
+texture = ExtResource("2_xk0jb")
+lifetime = 13.0
+preprocess = 10.0
+direction = Vector2(0, -2)
+spread = 25.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+angle_max = 100.0
+scale_amount_min = 0.3
+scale_amount_max = 0.5
+scale_amount_curve = SubResource("Curve_ya6mu")
+
+[node name="Collision" type="RigidBody2D" parent="." unique_id=1539783110]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision" unique_id=930554491]
+shape = SubResource("RectangleShape2D_ya6mu")
+
+[node name="HeatArea" type="Area2D" parent="." unique_id=1895402350]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_718gk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HeatArea" unique_id=391345708]
+position = Vector2(0, -20)
+shape = SubResource("RectangleShape2D_1dyu2")

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dr40wsgys86mq"]
+
+[ext_resource type="Texture2D" uid="uid://p0e8litw3k0s" path="res://Assets/Fauna/bamboo_coral.png" id="1_fs04n"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_sq7n4"]
+[ext_resource type="Resource" uid="uid://crja2pnt8fweh" path="res://Creatures/Profiles/bamboo_coral_profile.tres" id="3_fs04n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(26, 41)
+
+[node name="BambooCoral" type="Node2D" unique_id=1169632434]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1964360472]
+position = Vector2(0, -14.5)
+texture = ExtResource("1_fs04n")
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_sq7n4")]
+position = Vector2(0, -15)
+profile = ExtResource("3_fs04n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=214279583]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_ya6mu")

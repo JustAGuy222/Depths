@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bnjj8hs60560f"]
+
+[ext_resource type="Texture2D" uid="uid://cwcbs6gu1rnkb" path="res://Assets/Creatures/sloanes_viperfish.png" id="1_mseos"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m46w4"]
+atlas = ExtResource("1_mseos")
+region = Rect2(66, 0, 33, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cq3n5"]
+atlas = ExtResource("1_mseos")
+region = Rect2(0, 0, 33, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qxvce"]
+atlas = ExtResource("1_mseos")
+region = Rect2(33, 0, 33, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lcq4g"]
+atlas = ExtResource("1_mseos")
+region = Rect2(66, 0, 33, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gn8yu"]
+atlas = ExtResource("1_mseos")
+region = Rect2(99, 0, 33, 12)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m46w4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cq3n5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qxvce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lcq4g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gn8yu")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

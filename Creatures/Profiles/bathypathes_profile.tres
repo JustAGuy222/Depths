@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://cn22ns418dww3"]
+
+[ext_resource type="Texture2D" uid="uid://dk0sc0n2h6gfn" path="res://Assets/Creatures/Profiles/bathypathes_icon.png" id="1_1q1r6"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_54sy3"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_271xq"]
+[ext_resource type="Texture2D" uid="uid://dklf3ignvn0us" path="res://Assets/Creatures/Images/bathypathes_image.jpg" id="2_llin4"]
+[ext_resource type="Texture2D" uid="uid://ctcyqsl4udrr2" path="res://Assets/Creatures/Profiles/bathypathes_icon_selected.png" id="4_271xq"]
+
+[resource]
+script = ExtResource("1_54sy3")
+name = "Bathypathes"
+scientific_name = "Bathypathes pseudoalternata"
+rarity_image = ExtResource("2_271xq")
+profile_icon = ExtResource("1_1q1r6")
+selected_profile_icon = ExtResource("4_271xq")
+real_image = ExtResource("2_llin4")
+image_credit = "https://pmc.ncbi.nlm.nih.gov"
+animal_type = "Corals"
+size = "Up to 70cm or taller"
+depth = "331m - 4152m"
+habitat = "Twilight, Midnight, & Abyssal Zones"
+diet = "Organic Debris"
+range = "Pacific, Atlantic, and Indian Oceans"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

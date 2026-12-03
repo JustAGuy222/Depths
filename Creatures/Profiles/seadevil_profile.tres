@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bg7ywffga7rtm"]
+
+[ext_resource type="Texture2D" uid="uid://egldng4b02kk" path="res://Assets/Creatures/Profiles/black_seadevil_icon.png" id="1_kf4qk"]
+[ext_resource type="Texture2D" uid="uid://b2cj6ealeuijr" path="res://Assets/Creatures/Images/black_seadevil_image.png" id="2_41ein"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_wkutc"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="3_n42cn"]
+[ext_resource type="Texture2D" uid="uid://dqowaouv1n7in" path="res://Assets/Creatures/Profiles/black_seadevil_icon_selected.png" id="4_wkutc"]
+
+[resource]
+script = ExtResource("3_n42cn")
+name = "Black Seadevil"
+scientific_name = "Melanocetus johnsonii"
+rarity_image = ExtResource("2_wkutc")
+profile_icon = ExtResource("1_kf4qk")
+selected_profile_icon = ExtResource("4_wkutc")
+real_image = ExtResource("2_41ein")
+image_credit = "https://www.nationalgeographic.com"
+animal_type = "Fish"
+size = "20cm"
+depth = "100m - 4,500m"
+habitat = "Twilight Zone"
+diet = "Crustaceans"
+range = "Tropical Waters"
+fun_facts = "[ul]
+This creature is what is typically thought of when the name \"Anglerfish\" is brought up, despite only being one of near hundred anglerfish species!
+The male Black Seadevil is actually extremely tiny with no lure, and only exists to reproduce.
+[/ul]"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://dqimqnt6441rw"]
+
+[ext_resource type="SpriteFrames" uid="uid://bm1cgjh8ttqrc" path="res://Creatures/EmmisiveFrames/comb_jelly_emmisive_frames.tres" id="1_6tiw1"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_43bkd"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_60yos"]
+[ext_resource type="Resource" uid="uid://d17d6mobv5n3d" path="res://Creatures/Profiles/comb_jelly_profile.tres" id="2_eri5w"]
+[ext_resource type="SpriteFrames" uid="uid://brav88vko3nx0" path="res://Creatures/Frames/comb_jelly_frames.tres" id="3_6tiw1"]
+
+[resource]
+script = ExtResource("1_60yos")
+scene = ExtResource("1_43bkd")
+sprite = ExtResource("3_6tiw1")
+emmisive_sprite = ExtResource("1_6tiw1")
+speed = 1
+spawn_weight = 15
+profile = ExtResource("2_eri5w")
+hitbox_size = Vector2(3, 3)
+despawn_timer = 60.0
+movement_terminate_timer = 30.0
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

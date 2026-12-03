@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://cu15nx5uv1ld"]
+
+[ext_resource type="Resource" uid="uid://bdfdhtpl4l3d8" path="res://Creatures/Profiles/barreleye_profile.tres" id="1_85g26"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_gkdis"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="2_7268b"]
+[ext_resource type="SpriteFrames" uid="uid://dhn8qc8avqgmo" path="res://Creatures/Frames/barreleye_frames.tres" id="4_pti5i"]
+
+[resource]
+script = ExtResource("1_gkdis")
+scene = ExtResource("2_7268b")
+sprite = ExtResource("4_pti5i")
+speed = 6
+spawn_weight = 6
+profile = ExtResource("1_85g26")
+hitbox_size = Vector2(8, 5)
+despawn_timer = 100.0
+stop_timer = 20.0
+movement_terminate_timer = 10.0
+stop_oddity = 80
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

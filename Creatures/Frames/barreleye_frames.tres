@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dhn8qc8avqgmo"]
+
+[ext_resource type="Texture2D" uid="uid://67sbhx0jphdf" path="res://Assets/Creatures/barreleye.png" id="1_ushtw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0eika"]
+atlas = ExtResource("1_ushtw")
+region = Rect2(42, 0, 21, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fgk41"]
+atlas = ExtResource("1_ushtw")
+region = Rect2(0, 0, 21, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqrpm"]
+atlas = ExtResource("1_ushtw")
+region = Rect2(21, 0, 21, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rvvmf"]
+atlas = ExtResource("1_ushtw")
+region = Rect2(42, 0, 21, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vsew8"]
+atlas = ExtResource("1_ushtw")
+region = Rect2(63, 0, 21, 14)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0eika")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fgk41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eqrpm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rvvmf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vsew8")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 4.5
+}]

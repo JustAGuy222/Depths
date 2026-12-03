@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bx580lei8dnlg"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_df3cd"]
+[ext_resource type="Texture2D" uid="uid://fureqinfqxpm" path="res://Assets/Creatures/Profiles/gargoyle_fish_icon.png" id="1_ot837"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_a4jm7"]
+[ext_resource type="Texture2D" uid="uid://dc1mipeu4t5x4" path="res://Assets/Creatures/Images/gargoyle_fish_image.jpg" id="2_clowy"]
+[ext_resource type="Texture2D" uid="uid://dd8bh7xlfdr27" path="res://Assets/Creatures/Profiles/gargoyle_fish_icon_selected.png" id="4_a4jm7"]
+
+[resource]
+script = ExtResource("1_df3cd")
+name = "Gargoyle Fish"
+scientific_name = "Coelorinchus mirus"
+rarity_image = ExtResource("2_a4jm7")
+profile_icon = ExtResource("1_ot837")
+selected_profile_icon = ExtResource("4_a4jm7")
+real_image = ExtResource("2_clowy")
+image_credit = "https://fishesofaustralia.net.au"
+animal_type = "Fish"
+size = "35cm"
+depth = "130m - 400m"
+habitat = "Twilight Zone"
+diet = "Hard-Shelled Invertebrates"
+range = "Australlia"
+fun_facts = "[ul]
+The creatures scales are covered in tiny spines."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

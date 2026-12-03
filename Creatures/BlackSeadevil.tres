@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://dwh06ypwc8vic"]
+
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_dkahr"]
+[ext_resource type="SpriteFrames" uid="uid://dsrt2e0p5xjmd" path="res://Creatures/EmmisiveFrames/black_seadevil_emmisive_frames.tres" id="1_egtq3"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_x3ln5"]
+[ext_resource type="Resource" uid="uid://bg7ywffga7rtm" path="res://Creatures/Profiles/seadevil_profile.tres" id="2_o0o08"]
+[ext_resource type="SpriteFrames" uid="uid://cvds6inraq3yf" path="res://Creatures/Frames/black_seadevil_frames.tres" id="4_o0o08"]
+
+[resource]
+script = ExtResource("1_x3ln5")
+scene = ExtResource("1_dkahr")
+sprite = ExtResource("4_o0o08")
+emmisive_sprite = ExtResource("1_egtq3")
+speed = 3
+spawn_weight = 8
+profile = ExtResource("2_o0o08")
+hitbox_size = Vector2(10, 8)
+despawn_timer = 70.0
+stop_timer = 80.0
+movement_terminate_timer = 50.0
+stop_oddity = 95
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

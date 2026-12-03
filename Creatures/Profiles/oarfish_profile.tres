@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://kqr2bvgd6cqg"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_0c8ln"]
+[ext_resource type="Texture2D" uid="uid://cble27to14ymm" path="res://Assets/Creatures/Profiles/oarfish_icon.png" id="1_mr4sd"]
+[ext_resource type="Texture2D" uid="uid://c112urfy1qyho" path="res://Assets/GUI/RarityDisplays/rare_rarity.png" id="2_qgfde"]
+[ext_resource type="Texture2D" uid="uid://we68bdgapsvs" path="res://Assets/Creatures/Images/oarfish_image.jpg" id="2_ra2rj"]
+[ext_resource type="Texture2D" uid="uid://ccqhkgfn2t0wl" path="res://Assets/Creatures/Profiles/oarfish_icon_selected.png" id="4_qgfde"]
+
+[resource]
+script = ExtResource("1_0c8ln")
+name = "Oarfish"
+scientific_name = "Regalecus russellii"
+rarity_image = ExtResource("2_qgfde")
+profile_icon = ExtResource("1_mr4sd")
+selected_profile_icon = ExtResource("4_qgfde")
+real_image = ExtResource("2_ra2rj")
+image_credit = "https://www.inaturalist.org"
+animal_type = "Fish"
+size = "Up to 8m"
+depth = "300-1000m"
+habitat = "Twilight Zone"
+diet = "Crustaceans, Small Fish & Squid"
+range = "Pacific, Atlantic & Indian Oceans"
+fun_facts = "[ul]
+Oarfish are the longest bony fish in the world.
+Oarfish have the ability to self-amputate parts of their body to conserve energy.
+Oarfish were once nicknamed \"Doomsday Fish\", as they were thought in Japanese culture to wash up on shore before catastrophic events.
+Oarfish have the ability to sense vibrations and movement within the water."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

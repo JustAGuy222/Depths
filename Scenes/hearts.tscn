@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bwadfuhm2fj5g"]
+
+[ext_resource type="Script" uid="uid://duwby5d67exbs" path="res://Scripts/health_display.gd" id="1_0wlvp"]
+[ext_resource type="Texture2D" uid="uid://bgfsgrft8skrk" path="res://Assets/UI/Hearts.png" id="1_17tlr"]
+
+[node name="HealthDisplay" type="Control" unique_id=1857672363 node_paths=PackedStringArray("hearts")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1014.0
+offset_bottom = -611.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0wlvp")
+hearts = [NodePath("HBoxContainer/Heart"), NodePath("HBoxContainer/Heart2"), NodePath("HBoxContainer/Heart3")]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1718613522]
+layout_mode = 0
+offset_top = -2.0
+offset_right = 139.0
+offset_bottom = 41.0
+alignment = 1
+
+[node name="Heart" type="TextureRect" parent="HBoxContainer" unique_id=1297842845]
+layout_mode = 2
+texture = ExtResource("1_17tlr")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Heart2" type="TextureRect" parent="HBoxContainer" unique_id=521639985]
+layout_mode = 2
+texture = ExtResource("1_17tlr")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Heart3" type="TextureRect" parent="HBoxContainer" unique_id=674927378]
+layout_mode = 2
+texture = ExtResource("1_17tlr")
+expand_mode = 2
+stretch_mode = 4

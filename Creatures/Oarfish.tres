@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://b3jlf43nhenin"]
+
+[ext_resource type="Resource" uid="uid://kqr2bvgd6cqg" path="res://Creatures/Profiles/oarfish_profile.tres" id="1_8joon"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_ri4h0"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_s7hqx"]
+[ext_resource type="SpriteFrames" uid="uid://c05t3u7eiiev2" path="res://Creatures/Frames/oarfish_frames.tres" id="3_8joon"]
+
+[resource]
+script = ExtResource("1_ri4h0")
+scene = ExtResource("1_s7hqx")
+sprite = ExtResource("3_8joon")
+speed = 4
+spawn_weight = 2
+profile = ExtResource("1_8joon")
+hitbox_size = Vector2(6, 54)
+despawn_timer = 100.0
+stop_timer = 10.0
+movement_terminate_timer = 20.0
+stop_oddity = 40
+RotateWhenMoving = false
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://d17d6mobv5n3d"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_0ga85"]
+[ext_resource type="Texture2D" uid="uid://bapr5w83stw50" path="res://Assets/Creatures/Profiles/comb_jelly_icon.png" id="1_2505n"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_8tvyv"]
+[ext_resource type="Texture2D" uid="uid://c362bspx8hko1" path="res://Assets/Creatures/Images/comb_jelly_image.png" id="2_txy53"]
+[ext_resource type="Texture2D" uid="uid://bqph4f74kjan6" path="res://Assets/Creatures/Profiles/comb_jelly_icon_selected.png" id="4_8tvyv"]
+
+[resource]
+script = ExtResource("1_0ga85")
+name = "Sea Gooseberry"
+scientific_name = "Pleurobrachia pileus"
+rarity_image = ExtResource("2_8tvyv")
+profile_icon = ExtResource("1_2505n")
+selected_profile_icon = ExtResource("4_8tvyv")
+real_image = ExtResource("2_txy53")
+image_credit = "https://www.montereybayaquarium.org"
+animal_type = "Comb Jellies"
+size = "3cm"
+depth = "0m - 350m"
+habitat = "Daylight & Twilight Zones"
+diet = "Small Crustaceans"
+range = "Worldwide"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

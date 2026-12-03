@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d0cj1henwibpm"]
+
+[sub_resource type="Curve" id="Curve_beb1u"]
+_data = [Vector2(0, 0.12318838), 0.0, 0.0, 0, 0, Vector2(0.049822062, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[node name="Debris" type="CPUParticles2D" unique_id=215979447]
+z_index = 1
+amount = 15
+lifetime = 5.0
+explosiveness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(1, 9)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 7.0
+initial_velocity_max = 10.0
+angular_velocity_max = 3.0
+scale_amount_curve = SubResource("Curve_beb1u")
+color = Color(0.43, 0.2924, 0.32221335, 1)

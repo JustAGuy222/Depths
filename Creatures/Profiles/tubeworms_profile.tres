@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://xyctpks7jv81"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_d3yn4"]
+[ext_resource type="Texture2D" uid="uid://chtsylio1jdlq" path="res://Assets/Creatures/Profiles/tubeworms_icon.png" id="1_lwuvg"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_0s1p3"]
+[ext_resource type="Texture2D" uid="uid://mrgmfsd5lhme" path="res://Assets/Creatures/Images/tubeworms_image.jpg" id="2_jedmh"]
+[ext_resource type="Texture2D" uid="uid://b2eqfmmm2iaq7" path="res://Assets/Creatures/Profiles/tubeworms_icon_selected.png" id="4_0s1p3"]
+
+[resource]
+script = ExtResource("1_d3yn4")
+name = "Giant Tubeworms"
+scientific_name = "Riftia pachyptila"
+rarity_image = ExtResource("2_0s1p3")
+profile_icon = ExtResource("1_lwuvg")
+selected_profile_icon = ExtResource("4_0s1p3")
+real_image = ExtResource("2_jedmh")
+image_credit = "https://www.mbari.org"
+animal_type = "Worms"
+size = "2m"
+depth = "1900m - 3600m"
+habitat = "Midnight Zone"
+diet = "Nutrition From Sulfur-Oxidizing Bacteria"
+range = "Pacific Ocean & Galapagos Islands"
+fun_facts = "[ul]
+When threatened, the tubeworms can retract their feather-like gills into their shell to hide."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

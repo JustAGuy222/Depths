@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://b1ia6nlihpc20"]
+
+[ext_resource type="Texture2D" uid="uid://c6tl0t3o64dvb" path="res://Assets/Creatures/Profiles/headless_chicken_icon.png" id="1_am0mf"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_umtdu"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_lmelh"]
+[ext_resource type="Texture2D" uid="uid://cp1rxhqwutcin" path="res://Assets/Creatures/Images/headless_chicken_image.jpg" id="2_setqc"]
+[ext_resource type="Texture2D" uid="uid://biy72af20ymbv" path="res://Assets/Creatures/Profiles/headless_chicken_icon_selected.png" id="4_lmelh"]
+
+[resource]
+script = ExtResource("1_umtdu")
+name = "Headless Chicken"
+scientific_name = "Enypniastes eximia"
+rarity_image = ExtResource("2_lmelh")
+profile_icon = ExtResource("1_am0mf")
+selected_profile_icon = ExtResource("4_lmelh")
+real_image = ExtResource("2_setqc")
+image_credit = "https://oceanexplorer.noaa.gov"
+animal_type = "Sea Cucumbers"
+size = "11cm - 25cm"
+depth = "516m - 5689m"
+habitat = "Twilight, Midnight, & Abyssal Zones"
+diet = "Organic Particles"
+range = "Gulf of Mexico, Atlantic Ocean, New Zealand, & Southern Ocean"
+fun_facts = "[ul]
+This sea cucumber is know for being able to take off from the ocean floor to swim in the water column.
+When threatened, the Headless Chicken will excrete its waste before taking off in order to remove some of its body weight."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

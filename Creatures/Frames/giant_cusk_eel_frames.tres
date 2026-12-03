@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dtix8yjh077e6"]
+
+[ext_resource type="Texture2D" uid="uid://c0c7h2pqhw65y" path="res://Assets/Creatures/giant_cusk_eel.png" id="1_jvhvb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7ex3"]
+atlas = ExtResource("1_jvhvb")
+region = Rect2(0, 0, 56, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvhvb"]
+atlas = ExtResource("1_jvhvb")
+region = Rect2(0, 0, 56, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hxbl5"]
+atlas = ExtResource("1_jvhvb")
+region = Rect2(56, 0, 56, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_078x0"]
+atlas = ExtResource("1_jvhvb")
+region = Rect2(112, 0, 56, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7w5l5"]
+atlas = ExtResource("1_jvhvb")
+region = Rect2(168, 0, 56, 17)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7ex3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jvhvb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hxbl5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_078x0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7w5l5")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 2.0
+}]

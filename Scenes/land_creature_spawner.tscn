@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bce7ms68h0er0"]
+
+[ext_resource type="Script" uid="uid://bwxk4l3d1lrtn" path="res://Scripts/land_creature_spawner.gd" id="1_heea0"]
+
+[node name="LandCreatureSpawner" type="Node2D" unique_id=867626971]
+script = ExtResource("1_heea0")

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c6k23nrh215xo"]
+
+[ext_resource type="Texture2D" uid="uid://cnotkim8su5ct" path="res://Assets/Fauna/tubeworms.png" id="1_p3nnk"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_2rebk"]
+[ext_resource type="Resource" uid="uid://xyctpks7jv81" path="res://Creatures/Profiles/tubeworms_profile.tres" id="3_p3nnk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(12, 17)
+
+[node name="Tubeworms" type="Node2D" unique_id=46150909]
+position = Vector2(0, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1023694906]
+position = Vector2(0, -3.5)
+texture = ExtResource("1_p3nnk")
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_2rebk")]
+profile = ExtResource("3_p3nnk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=392251230]
+position = Vector2(0, -3.5)
+shape = SubResource("RectangleShape2D_ya6mu")

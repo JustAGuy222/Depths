@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://c1hbybs0o167d"]
+
+[ext_resource type="Texture2D" uid="uid://bxg4qlqshgsil" path="res://Assets/Creatures/Profiles/giant_cusk_eel_icon.png" id="1_4sf6c"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_y13og"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_cdruq"]
+[ext_resource type="Texture2D" uid="uid://c07pl77xf2jao" path="res://Assets/Creatures/Images/giant_cusk_eel_image.jpg" id="2_rtyh5"]
+[ext_resource type="Texture2D" uid="uid://wmuy6010g1rk" path="res://Assets/Creatures/Profiles/giant_cusk_eel_icon_selected.png" id="4_cdruq"]
+
+[resource]
+script = ExtResource("1_y13og")
+name = "Giant Cusk Eel"
+scientific_name = "Spectrunculus grandis"
+rarity_image = ExtResource("2_cdruq")
+profile_icon = ExtResource("1_4sf6c")
+selected_profile_icon = ExtResource("4_cdruq")
+real_image = ExtResource("2_rtyh5")
+image_credit = "https://www.mbari.org"
+animal_type = "Fish"
+size = "1.3m"
+depth = "2000m-4300m"
+habitat = "Midnight & Abyssal Zones"
+diet = "Invertabrates & Dead Remains"
+range = "Pacific & Atlantic Ocean"
+fun_facts = "[ul]
+The Giant Cusk Eels heavily rely on their sense of smell to find their food.
+"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

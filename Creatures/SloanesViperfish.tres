@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://q3ajchx4rcxg"]
+
+[ext_resource type="Resource" uid="uid://dgx0bmrxf05eb" path="res://Creatures/Profiles/viperfish_profile.tres" id="1_dalhr"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_no0pb"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_q4jmt"]
+[ext_resource type="SpriteFrames" uid="uid://bnjj8hs60560f" path="res://Creatures/Frames/sloanes_viperfish_frames.tres" id="3_kwk1h"]
+
+[resource]
+script = ExtResource("1_no0pb")
+scene = ExtResource("1_q4jmt")
+sprite = ExtResource("3_kwk1h")
+speed = 8
+spawn_weight = 12
+profile = ExtResource("1_dalhr")
+hitbox_size = Vector2(15, 3)
+despawn_timer = 70.0
+stop_timer = 80.0
+movement_terminate_timer = 10.0
+stop_oddity = 70
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

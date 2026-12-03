@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://de7rangek2joa"]
+
+[ext_resource type="Texture2D" uid="uid://daywe5luhrphj" path="res://Assets/Creatures/Profiles/sponge_crab_icon.png" id="1_8qbdw"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_ixckn"]
+[ext_resource type="Texture2D" uid="uid://c112urfy1qyho" path="res://Assets/GUI/RarityDisplays/rare_rarity.png" id="2_bwlm8"]
+[ext_resource type="Texture2D" uid="uid://1mr3t71cygrf" path="res://Assets/Creatures/Images/sponge_crab_image.png" id="3_rsgui"]
+[ext_resource type="Texture2D" uid="uid://bsd3h4wu3qpjf" path="res://Assets/Creatures/Profiles/sponge_crab_icon_selected.png" id="5_5tkx4"]
+
+[resource]
+script = ExtResource("1_ixckn")
+name = "Sponge Crab"
+scientific_name = "Sphaerodromia brizops"
+rarity_image = ExtResource("2_bwlm8")
+profile_icon = ExtResource("1_8qbdw")
+selected_profile_icon = ExtResource("5_5tkx4")
+real_image = ExtResource("3_rsgui")
+image_credit = "https://www.bbc.co.uk"
+animal_type = "Crustaceans"
+size = "4cm"
+depth = "300m"
+habitat = "Twilight Zone"
+diet = "Small Invertebrates, Mollusks, and Organic Debris"
+range = "Indian Ocean"
+fun_facts = "[ul]
+This species of sponge crab is famous for wearing invertebrates on its head like a hat."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

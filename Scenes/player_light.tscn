@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c1lim0ufyweyd"]
+
+[ext_resource type="Script" uid="uid://lhv33jrago3w" path="res://Scripts/point_light_toward_mouse.gd" id="1_xysjw"]
+[ext_resource type="Texture2D" uid="uid://dl7e1smp347yl" path="res://Assets/point_light.png" id="2_1qjaf"]
+
+[node name="PlayerLight" type="Node2D" unique_id=1524575848]
+script = ExtResource("1_xysjw")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1430191244]
+position = Vector2(-35.000004, 4)
+rotation = -1.575269
+scale = Vector2(0.20597145, 0.15399332)
+texture = ExtResource("2_1qjaf")

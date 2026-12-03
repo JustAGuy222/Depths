@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dm3hgfvb4j66e"]
+
+[ext_resource type="Script" uid="uid://blgs4w1mk3883" path="res://Scripts/StateVarier.gd" id="1_cpg04"]
+[ext_resource type="Texture2D" uid="uid://qibo0nby3ei" path="res://Assets/Fauna/glass_sponge.png" id="2_m6e4k"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="3_7boui"]
+[ext_resource type="Resource" uid="uid://bjt7hrunbq82" path="res://Creatures/Profiles/glass_sponge_profile.tres" id="4_cpg04"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya6mu"]
+atlas = ExtResource("2_m6e4k")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(6, 9)
+
+[node name="glass_sponge" type="Node2D" unique_id=472647901 node_paths=PackedStringArray("Sprite")]
+position = Vector2(0, 2)
+script = ExtResource("1_cpg04")
+MaxImages = 2
+Sprite = NodePath("Sprite2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1966235356]
+position = Vector2(0, -0.5)
+texture = SubResource("AtlasTexture_ya6mu")
+hframes = 3
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("3_7boui")]
+profile = ExtResource("4_cpg04")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=1789627804]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_ya6mu")

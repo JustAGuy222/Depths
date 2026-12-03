@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://do1r2ensegint"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_2svum"]
+[ext_resource type="Texture2D" uid="uid://iybf7lk4fq47" path="res://Assets/Creatures/Profiles/unicumber_icon.png" id="1_k4y8t"]
+[ext_resource type="Texture2D" uid="uid://b76662y8dsrmy" path="res://Assets/GUI/RarityDisplays/unfathomable_rarity.png" id="2_8544w"]
+[ext_resource type="Texture2D" uid="uid://dkuwhbnf8t41i" path="res://Assets/Creatures/Images/unicumber_image.png" id="2_xtet8"]
+[ext_resource type="Texture2D" uid="uid://6cikcsq2v7je" path="res://Assets/Creatures/Profiles/unicumber_icon_selected.png" id="4_8544w"]
+
+[resource]
+script = ExtResource("1_2svum")
+name = "Unicumber"
+scientific_name = "Not yet defined"
+rarity_image = ExtResource("2_8544w")
+profile_icon = ExtResource("1_k4y8t")
+selected_profile_icon = ExtResource("4_8544w")
+real_image = ExtResource("2_xtet8")
+image_credit = "https://www.gu.se"
+animal_type = "Sea Cucumber"
+size = "Large (Specifics Unknown)"
+depth = "3500m - 5500m"
+habitat = "Abyssal Zone"
+diet = "Most likely organic debris"
+range = "Pacific Ocean"
+fun_facts = "[ul]
+This creature was discovered as recently as 2024 and has not been seen sense."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

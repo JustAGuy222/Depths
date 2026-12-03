@@ -1,0 +1,37 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://30wxpi5sfe0r"]
+
+[ext_resource type="Texture2D" uid="uid://c8t6t6sn7o6sv" path="res://Assets/Creatures/scaley_foot_gastropod.png" id="1_rgodq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_txaax"]
+atlas = ExtResource("1_rgodq")
+region = Rect2(13, 0, 13, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_knsvt"]
+atlas = ExtResource("1_rgodq")
+region = Rect2(0, 0, 13, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vjqk"]
+atlas = ExtResource("1_rgodq")
+region = Rect2(13, 0, 13, 8)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_txaax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_knsvt")
+}],
+"loop": 1,
+"name": &"Walking",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vjqk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

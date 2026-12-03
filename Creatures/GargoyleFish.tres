@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://c81c0if6tfivv"]
+
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_a3h0f"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_qbxy4"]
+[ext_resource type="Resource" uid="uid://bx580lei8dnlg" path="res://Creatures/Profiles/gargoyle_fish_profile.tres" id="1_vdif3"]
+[ext_resource type="SpriteFrames" uid="uid://dtvdegw48xrcv" path="res://Creatures/Frames/gargoyle_fish_frames.tres" id="3_vdif3"]
+
+[resource]
+script = ExtResource("1_a3h0f")
+scene = ExtResource("1_qbxy4")
+sprite = ExtResource("3_vdif3")
+speed = 4
+spawn_weight = 10
+profile = ExtResource("1_vdif3")
+hitbox_size = Vector2(15, 4)
+despawn_timer = 70.0
+stop_timer = 10.0
+movement_terminate_timer = 30.0
+stop_oddity = 60
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

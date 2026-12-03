@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dsvvan5m4u7c1"]
+
+[ext_resource type="Script" uid="uid://123x0uqerjyg" path="res://Scripts/fish.gd" id="1_8um3m"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_j2ykt"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fd6ru"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_uuvgy"]
+light_mode = 1
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0rl1p"]
+animations = []
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1dyu2"]
+size = Vector2(0, 0)
+
+[node name="Creature" type="CharacterBody2D" unique_id=1232443202]
+z_index = 2
+script = ExtResource("1_8um3m")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1114311298]
+path_desired_distance = 0.1
+navigation_layers = 0
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1463925608]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_fd6ru")
+
+[node name="Emmisive" type="AnimatedSprite2D" parent="Sprite" unique_id=1029048798]
+texture_filter = 1
+material = SubResource("CanvasItemMaterial_uuvgy")
+sprite_frames = SubResource("SpriteFrames_0rl1p")
+animation = &""
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_j2ykt")]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=757613606]
+shape = SubResource("RectangleShape2D_1dyu2")
+
+[node name="Timers" type="Node2D" parent="." unique_id=104738376]
+
+[node name="DespawnTimer" type="Timer" parent="Timers" unique_id=845847613]
+
+[node name="PathfindingTerminateTimer" type="Timer" parent="Timers" unique_id=1003331081]
+
+[node name="StopTimer" type="Timer" parent="Timers" unique_id=25097152]
+
+[node name="PropelDelay" type="Timer" parent="Timers" unique_id=935957977]
+wait_time = 3.0
+
+[connection signal="timeout" from="Timers/DespawnTimer" to="." method="_on_despawn_timer_timeout"]
+[connection signal="timeout" from="Timers/PathfindingTerminateTimer" to="." method="_on_pathfinding_terminate_timer_timeout"]
+[connection signal="timeout" from="Timers/StopTimer" to="." method="_on_stop_timer_timeout"]
+[connection signal="timeout" from="Timers/PropelDelay" to="." method="_on_propel_delay_timeout"]

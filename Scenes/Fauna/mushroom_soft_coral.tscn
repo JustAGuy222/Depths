@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://drw6taycm6kxp"]
+
+[ext_resource type="Script" uid="uid://dre8narsakshi" path="res://Scripts/mushroom_soft_coral.gd" id="1_4eq86"]
+[ext_resource type="Texture2D" uid="uid://dw7ypw71bcl51" path="res://Assets/Fauna/mushroom_soft_coral.png" id="1_oqptg"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_l2c0i"]
+[ext_resource type="PackedScene" uid="uid://dh2i81rh1g50i" path="res://Scenes/Particles/bubble_explosion.tscn" id="5_csiya"]
+[ext_resource type="Resource" uid="uid://cyof6x86307eg" path="res://Creatures/Profiles/mushroom_soft_coral_profile.tres" id="5_xo7k8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(16, 13.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ikkvu"]
+size = Vector2(79, 75)
+
+[node name="MushroomSoftCoral" type="Node2D" unique_id=1550269863 node_paths=PackedStringArray("Sprite", "HideTimer")]
+script = ExtResource("1_4eq86")
+Sprite = NodePath("Sprite2D")
+HideTimer = NodePath("HideTimer")
+HidingTime = 2
+hiding_particles = ExtResource("5_csiya")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=673415534]
+texture_filter = 1
+position = Vector2(0, -0.5)
+texture = ExtResource("1_oqptg")
+hframes = 2
+frame = 1
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_l2c0i")]
+position = Vector2(0, -0.5)
+profile = ExtResource("5_xo7k8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=1206186847]
+position = Vector2(0, -0.25)
+shape = SubResource("RectangleShape2D_ya6mu")
+
+[node name="RetreatArea" type="Area2D" parent="." unique_id=770921236]
+position = Vector2(0, -0.5)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RetreatArea" unique_id=317630382]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_ikkvu")
+
+[node name="HideTimer" type="Timer" parent="." unique_id=1901511159]
+
+[connection signal="body_entered" from="RetreatArea" to="." method="_on_retreat_area_body_entered"]
+[connection signal="body_exited" from="RetreatArea" to="." method="_on_retreat_area_body_exited"]
+[connection signal="timeout" from="HideTimer" to="." method="_on_hide_timer_timeout"]

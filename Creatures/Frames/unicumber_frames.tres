@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bk45ccrme27qk"]
+
+[ext_resource type="Texture2D" uid="uid://dp4qxx5fqfgn5" path="res://Assets/Creatures/unicumber.png" id="1_wsxpb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsxpb"]
+atlas = ExtResource("1_wsxpb")
+region = Rect2(0, 0, 26, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qxgxa"]
+atlas = ExtResource("1_wsxpb")
+region = Rect2(26, 0, 26, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n16eb"]
+atlas = ExtResource("1_wsxpb")
+region = Rect2(52, 0, 26, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkb5d"]
+atlas = ExtResource("1_wsxpb")
+region = Rect2(0, 0, 26, 11)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsxpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qxgxa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsxpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n16eb")
+}],
+"loop": 1,
+"name": &"Walking",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkb5d")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

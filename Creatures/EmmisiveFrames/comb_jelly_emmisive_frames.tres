@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bm1cgjh8ttqrc"]
+
+[ext_resource type="Texture2D" uid="uid://bau0h1d0tlngd" path="res://Assets/Creatures/Emmisive/comb_jelly+emmisive.png" id="1_u106w"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8a4f3"]
+atlas = ExtResource("1_u106w")
+region = Rect2(0, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_icp07"]
+atlas = ExtResource("1_u106w")
+region = Rect2(0, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmnrn"]
+atlas = ExtResource("1_u106w")
+region = Rect2(7, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ahuar"]
+atlas = ExtResource("1_u106w")
+region = Rect2(14, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52woe"]
+atlas = ExtResource("1_u106w")
+region = Rect2(21, 0, 7, 6)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8a4f3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_icp07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmnrn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ahuar")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52woe")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

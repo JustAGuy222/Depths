@@ -1,0 +1,54 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://brav88vko3nx0"]
+
+[ext_resource type="Texture2D" uid="uid://b55buuvw0japb" path="res://Assets/Creatures/comb_jelly.png" id="1_whvf0"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oj86h"]
+load_path = "res://.godot/imported/comb_jelly.png-af3b55ada141a2cb09e810003998186b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ncck"]
+atlas = SubResource("CompressedTexture2D_oj86h")
+region = Rect2(0, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_whvf0"]
+atlas = ExtResource("1_whvf0")
+region = Rect2(0, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivlfv"]
+atlas = ExtResource("1_whvf0")
+region = Rect2(7, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jblcx"]
+atlas = ExtResource("1_whvf0")
+region = Rect2(14, 0, 7, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mnv1t"]
+atlas = ExtResource("1_whvf0")
+region = Rect2(21, 0, 7, 6)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ncck")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_whvf0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ivlfv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jblcx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mnv1t")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

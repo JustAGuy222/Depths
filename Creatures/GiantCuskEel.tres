@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://cvp4mn2780nxs"]
+
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_678ug"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_r38mi"]
+[ext_resource type="Resource" uid="uid://c1hbybs0o167d" path="res://Creatures/Profiles/giant_cusk_eel_profile.tres" id="1_txf2m"]
+[ext_resource type="SpriteFrames" uid="uid://dtix8yjh077e6" path="res://Creatures/Frames/giant_cusk_eel_frames.tres" id="3_txf2m"]
+
+[resource]
+script = ExtResource("1_r38mi")
+scene = ExtResource("1_678ug")
+sprite = ExtResource("3_txf2m")
+speed = 3
+spawn_weight = 11
+profile = ExtResource("1_txf2m")
+hitbox_size = Vector2(28, 6)
+despawn_timer = 70.0
+stop_timer = 10.0
+movement_terminate_timer = 30.0
+stop_oddity = 20
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://cfaivv82sedkb"]
+
+[ext_resource type="Texture2D" uid="uid://b7m46ao5k4rvy" path="res://Assets/Creatures/Profiles/pink_vent_fish_icon.png" id="1_8fipe"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_dewj1"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_anmho"]
+[ext_resource type="Texture2D" uid="uid://ca1b56rohlu4" path="res://Assets/Creatures/Images/pink_vent_fish_image.jpg" id="2_kllf8"]
+[ext_resource type="Texture2D" uid="uid://c2vucxjm0tfar" path="res://Assets/Creatures/Profiles/pink_vent_fish_icon_selected.png" id="4_anmho"]
+
+[resource]
+script = ExtResource("1_dewj1")
+name = "Pink Vent Fish"
+scientific_name = "Thermarces cerberus"
+rarity_image = ExtResource("2_anmho")
+profile_icon = ExtResource("1_8fipe")
+selected_profile_icon = ExtResource("4_anmho")
+real_image = ExtResource("2_kllf8")
+image_credit = "https://www.fishbase.se"
+animal_type = "Fish"
+size = "21.8cm"
+depth = "2300m - 2630m"
+habitat = "Midnight Zone"
+diet = "Molluscs & Amphipods"
+range = "Pacific Ocean & Galapagos Islands"
+fun_facts = "[ul]
+The Pink Vent Fish are very important to the Hydrothermal Vents biodivsersity, as them eating large limpets helps the tubeworm in the area settle."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

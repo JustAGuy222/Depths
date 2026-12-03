@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://576hbqmwo4xr"]
+
+[ext_resource type="Texture2D" uid="uid://dk0sc0n2h6gfn" path="res://Assets/Creatures/Profiles/bathypathes_icon.png" id="1_b77ww"]
+[ext_resource type="Script" uid="uid://dgmub1mh10grf" path="res://Scripts/profile.gd" id="2_wi0ei"]
+
+[node name="Profile" type="TextureButton" unique_id=837560557]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+offset_right = 146.0
+offset_bottom = 142.0
+mouse_filter = 1
+action_mode = 0
+texture_normal = ExtResource("1_b77ww")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2_wi0ei")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

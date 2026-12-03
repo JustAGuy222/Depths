@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bne3mfb3pwt7y"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_ipgsb"]
+[ext_resource type="Texture2D" uid="uid://cpb3cbbycwqtc" path="res://Assets/Creatures/Profiles/brownsnout_spookfish_icon.png" id="1_nc7b7"]
+[ext_resource type="Texture2D" uid="uid://vcmoo15iru3m" path="res://Assets/Creatures/Images/brownsnout_spookfish_image.jpg" id="2_dkfmd"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_ya5ia"]
+[ext_resource type="Texture2D" uid="uid://g1mh0piv2i71" path="res://Assets/Creatures/Profiles/brownsnout_spookfish_icon_selected.png" id="4_ya5ia"]
+
+[resource]
+script = ExtResource("1_ipgsb")
+name = "Brownsnout Spookfish"
+scientific_name = "Dolichopteryx longipes"
+rarity_image = ExtResource("2_ya5ia")
+profile_icon = ExtResource("1_nc7b7")
+selected_profile_icon = ExtResource("4_ya5ia")
+real_image = ExtResource("2_dkfmd")
+image_credit = "https://fishbase.se"
+animal_type = "Fish"
+size = "18cm"
+depth = "500m - 2400m"
+habitat = "Twilight & Midnight Zones"
+diet = "Small Crustaceans"
+range = "Worldwide in tropical & temperate waters"
+fun_facts = "[ul]
+The Brownsnout Spookfish is the only known vertebrate to use mirrors in its eyes.
+"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

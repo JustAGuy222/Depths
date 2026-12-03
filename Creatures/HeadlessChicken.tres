@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://diba7j12pe6i6"]
+
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_3q8ft"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_402v1"]
+[ext_resource type="Resource" uid="uid://b1ia6nlihpc20" path="res://Creatures/Profiles/headless_chicken_profile.tres" id="1_on2ru"]
+[ext_resource type="SpriteFrames" uid="uid://cevpgigoos208" path="res://Creatures/Frames/headless_chicken_frames.tres" id="3_on2ru"]
+
+[resource]
+script = ExtResource("1_402v1")
+scene = ExtResource("1_3q8ft")
+sprite = ExtResource("3_on2ru")
+speed = 4
+spawn_weight = 10
+profile = ExtResource("1_on2ru")
+hitbox_size = Vector2(3, 5)
+despawn_timer = 80.0
+stop_timer = 5.0
+fish_movement = 1
+movement_terminate_timer = 40.0
+stop_oddity = 10
+RotateWhenMoving = false
+propel_delay = 2.0
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

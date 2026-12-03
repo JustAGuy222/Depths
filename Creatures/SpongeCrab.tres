@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://dyr8o41eedgl8"]
+
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_4up18"]
+[ext_resource type="Resource" uid="uid://de7rangek2joa" path="res://Creatures/Profiles/sponge_crab_profile.tres" id="1_b7tme"]
+[ext_resource type="PackedScene" uid="uid://dx685v02ytnaw" path="res://Scenes/Crustacean.tscn" id="1_rlcku"]
+[ext_resource type="SpriteFrames" uid="uid://bbtsgc2k4ayiv" path="res://Creatures/Frames/sponge_crab_frames.tres" id="3_b7tme"]
+
+[resource]
+script = ExtResource("1_4up18")
+scene = ExtResource("1_rlcku")
+sprite = ExtResource("3_b7tme")
+speed = 4
+spawn_weight = 1
+profile = ExtResource("1_b7tme")
+hitbox_size = Vector2(3, 5)
+despawn_timer = 80.0
+stop_timer = 20.0
+crustacean_hitbox = Rect2(-5, -1, 10, 5)
+max_movement_distance = 5.0
+min_movement_distance = 10.0
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

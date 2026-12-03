@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://2mvc31p8ghrh"]
+
+[ext_resource type="Texture2D" uid="uid://dynr68sfx4ik2" path="res://Assets/Creatures/Profiles/bigfin_squid_icon.png" id="1_h47ag"]
+[ext_resource type="Texture2D" uid="uid://c112urfy1qyho" path="res://Assets/GUI/RarityDisplays/rare_rarity.png" id="2_4yy5r"]
+[ext_resource type="Texture2D" uid="uid://dtum8y0t5e2at" path="res://Assets/Creatures/Images/bigfin_squid_image.jpg" id="2_dscp0"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="3_4yy5r"]
+[ext_resource type="Texture2D" uid="uid://bpkowadfrnia7" path="res://Assets/Creatures/Profiles/bigfin_squid_icon_selected.png" id="4_e1l8h"]
+
+[resource]
+script = ExtResource("3_4yy5r")
+name = "Bigfin Squid"
+scientific_name = "Magnapinna pacifica"
+rarity_image = ExtResource("2_4yy5r")
+profile_icon = ExtResource("1_h47ag")
+selected_profile_icon = ExtResource("4_e1l8h")
+real_image = ExtResource("2_dscp0")
+image_credit = "https://oceanexplorer.noaa.gov"
+animal_type = "Cephalopods"
+size = "6m or more"
+depth = "1600m - 6200m"
+habitat = "Midnight & Abyssal Zones"
+diet = "Unknown"
+range = "Worldwide"
+fun_facts = "[ul]
+The Bigfin Squid has only been encountered around 70 times, making it very ellusive."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

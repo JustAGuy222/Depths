@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://wp5jlj64h1jm"]
+
+[ext_resource type="Texture2D" uid="uid://ckdnutgigsi1i" path="res://Assets/Creatures/bigfin_squid.png" id="1_gao6m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3dpcp"]
+atlas = ExtResource("1_gao6m")
+region = Rect2(0, 0, 27, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bx8a7"]
+atlas = ExtResource("1_gao6m")
+region = Rect2(0, 0, 27, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h7ui6"]
+atlas = ExtResource("1_gao6m")
+region = Rect2(27, 0, 27, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t7jfe"]
+atlas = ExtResource("1_gao6m")
+region = Rect2(54, 0, 27, 81)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3dpcp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bx8a7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h7ui6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7jfe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h7ui6")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 2.0
+}]

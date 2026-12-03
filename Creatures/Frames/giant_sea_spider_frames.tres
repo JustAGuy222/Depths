@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dlbtb8bdtdi0u"]
+
+[ext_resource type="Texture2D" uid="uid://bjj3ebsrxpjxc" path="res://Assets/Creatures/giant_sea_spider.png" id="1_b7k8p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkb4p"]
+atlas = ExtResource("1_b7k8p")
+region = Rect2(0, 0, 18, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1ngu"]
+atlas = ExtResource("1_b7k8p")
+region = Rect2(18, 0, 18, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oox0n"]
+atlas = ExtResource("1_b7k8p")
+region = Rect2(36, 0, 18, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7k8p"]
+atlas = ExtResource("1_b7k8p")
+region = Rect2(0, 0, 18, 12)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkb4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1ngu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkb4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oox0n")
+}],
+"loop": 1,
+"name": &"Walking",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7k8p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

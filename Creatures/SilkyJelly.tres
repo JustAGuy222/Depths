@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://c0r5ur06in3ku"]
+
+[ext_resource type="SpriteFrames" uid="uid://bh3hwxxlas8v0" path="res://Creatures/EmmisiveFrames/silky_jelly_emmisive_frames.tres" id="1_o6uc6"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_xk13a"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="2_ac3u7"]
+[ext_resource type="Resource" uid="uid://b850fw8m7c1n2" path="res://Creatures/Profiles/silky_jelly_profile.tres" id="2_sifis"]
+[ext_resource type="SpriteFrames" uid="uid://1jvyo2twprt" path="res://Creatures/Frames/silky_jelly_frames.tres" id="4_sifis"]
+
+[resource]
+script = ExtResource("1_xk13a")
+scene = ExtResource("2_ac3u7")
+sprite = ExtResource("4_sifis")
+emmisive_sprite = ExtResource("1_o6uc6")
+speed = 15
+spawn_weight = 14
+profile = ExtResource("2_sifis")
+hitbox_size = Vector2(5, 3)
+despawn_timer = 60.0
+stop_timer = 5.0
+fish_movement = 1
+movement_terminate_timer = 8.0
+stop_oddity = 85
+propel_delay = 0.5
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

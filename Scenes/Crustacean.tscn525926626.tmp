@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dx685v02ytnaw"]
+
+[ext_resource type="Script" uid="uid://cf81g13pknik1" path="res://Scenes/crustacean.gd" id="1_6a3ra"]
+[ext_resource type="SpriteFrames" uid="uid://dgqjklourrqqb" path="res://Creatures/Frames/yeticrab.tres" id="1_6jemn"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_dlbl1"]
+[ext_resource type="Resource" uid="uid://bdfdhtpl4l3d8" path="res://Creatures/Profiles/barreleye_profile.tres" id="4_r234p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(14, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62l0b"]
+size = Vector2(14, 11)
+
+[node name="Crustacean" type="CharacterBody2D" unique_id=1889591809]
+script = ExtResource("1_6a3ra")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1196762865]
+texture_filter = 1
+sprite_frames = ExtResource("1_6jemn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1429918067]
+position = Vector2(0, -2.5)
+shape = SubResource("RectangleShape2D_ya6mu")
+
+[node name="Timers" type="Node2D" parent="." unique_id=1690848191]
+
+[node name="DespawnTimer" type="Timer" parent="Timers" unique_id=1709322702]
+
+[node name="Movement" type="Timer" parent="Timers" unique_id=212161961]
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_dlbl1")]
+profile = ExtResource("4_r234p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=872654560]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_62l0b")

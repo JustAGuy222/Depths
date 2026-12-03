@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://700c3fobhner"]
+
+[ext_resource type="Texture2D" uid="uid://bsgjpgd4sdags" path="res://Assets/Creatures/Profiles/giant_sea_spider_icon.png" id="1_8mjvw"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_16yk0"]
+[ext_resource type="Texture2D" uid="uid://bofj6g3ifi0qq" path="res://Assets/Creatures/Images/giant_sea_spider_image.jpg" id="2_ivgsi"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_lho2v"]
+[ext_resource type="Texture2D" uid="uid://cn5qxhgjqm27n" path="res://Assets/Creatures/Profiles/giant_sea_spider_icon_selected.png" id="4_lho2v"]
+
+[resource]
+script = ExtResource("1_16yk0")
+name = "Giant Sea Spider"
+scientific_name = "Colossendeis spp."
+rarity_image = ExtResource("2_lho2v")
+profile_icon = ExtResource("1_8mjvw")
+selected_profile_icon = ExtResource("4_lho2v")
+real_image = ExtResource("2_ivgsi")
+image_credit = "https://www.mbari.org"
+animal_type = "Other Invertebrates"
+size = "51cm"
+depth = "2200m - 4000m"
+habitat = "Midnight Zone"
+diet = "Sea Anemones, Hydroids, Jellies & other Invertebrates"
+range = "Worldwide"
+fun_facts = "[ul]
+Giant Sea Spiders use a long proboscis to suck in their prey."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://cxs5rerfaruu1"]
+
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_da8cf"]
+[ext_resource type="Resource" uid="uid://dg30vclhqjagn" path="res://Creatures/Profiles/yeti_crab_profile.tres" id="1_ivhop"]
+[ext_resource type="PackedScene" uid="uid://dx685v02ytnaw" path="res://Scenes/Crustacean.tscn" id="1_q3dnc"]
+[ext_resource type="SpriteFrames" uid="uid://dgidyrtwtda04" path="res://Creatures/Frames/yeti_crab_frames.tres" id="3_ivhop"]
+
+[resource]
+script = ExtResource("1_da8cf")
+scene = ExtResource("1_q3dnc")
+sprite = ExtResource("3_ivhop")
+speed = 4
+spawn_weight = 12
+profile = ExtResource("1_ivhop")
+hitbox_size = Vector2(4, 5)
+despawn_timer = 40.0
+stop_timer = 5.0
+crustacean_hitbox = Rect2(-7, -5, 14, 6)
+max_movement_distance = 5.0
+min_movement_distance = 2.0
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

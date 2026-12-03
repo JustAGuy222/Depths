@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://b8v61fsq07lem"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_1rng5"]
+[ext_resource type="Texture2D" uid="uid://cl8naoro5kd6p" path="res://Assets/Creatures/Profiles/bloody_belly_comb_jelly_icon.png" id="1_ufcrt"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_57okh"]
+[ext_resource type="Texture2D" uid="uid://cutkfxq3t85sh" path="res://Assets/Creatures/Images/bloody_belly_comb_jelly_image.jpg" id="2_hpbka"]
+[ext_resource type="Texture2D" uid="uid://c5jlgaqjto1v4" path="res://Assets/Creatures/Profiles/bloody_belly_comb_jelly_icon_selected.png" id="4_57okh"]
+
+[resource]
+script = ExtResource("1_1rng5")
+name = "Bloody Belly Comb Jelly"
+scientific_name = "Lampocteis cruentiventer"
+rarity_image = ExtResource("2_57okh")
+profile_icon = ExtResource("1_ufcrt")
+selected_profile_icon = ExtResource("4_57okh")
+real_image = ExtResource("2_hpbka")
+image_credit = "https://www.mbari.org"
+animal_type = "Comb Jellies"
+size = "16cm"
+depth = "250m-1500m"
+habitat = "Twilight & Midnight Zones"
+diet = "Unknown"
+range = "Pacific Ocean"
+fun_facts = "[ul]
+The bulbs that hang below the bloody belly comb jelly are, as their name would imply, a stomach.
+The bloody belly comb jelly adapted its red coloring due to the fact that red is one of the hardest colors to see in the deep sea."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

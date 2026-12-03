@@ -1,0 +1,72 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dqk36d2kwu1kv"]
+
+[ext_resource type="Texture2D" uid="uid://dvgruopuhsw0m" path="res://Assets/Creatures/bloody_belly_comb_jelly.png" id="1_ksbjn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ok5qr"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(0, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1it43"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(10, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_va2wr"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(20, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eomul"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(30, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3t7t4"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(0, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jks0i"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(10, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ol74k"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(20, 0, 10, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_haw6a"]
+atlas = ExtResource("1_ksbjn")
+region = Rect2(30, 0, 10, 11)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ok5qr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1it43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_va2wr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eomul")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3t7t4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jks0i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ol74k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_haw6a")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://dgx0bmrxf05eb"]
+
+[ext_resource type="Texture2D" uid="uid://btw0mjuipls0p" path="res://Assets/Creatures/Profiles/viperfish_icon_selected.png" id="1_3xcaa"]
+[ext_resource type="Texture2D" uid="uid://d1td40lm8nrhu" path="res://Assets/Creatures/Images/sloanes_viperfish.jpg" id="2_3xcaa"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_y3enf"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="3_ohlfg"]
+[ext_resource type="Texture2D" uid="uid://dxosxm2yf7m4t" path="res://Assets/Creatures/Profiles/viperfish_icon.png" id="4_y3enf"]
+
+[resource]
+script = ExtResource("3_ohlfg")
+name = "Sloane's Viperfish"
+scientific_name = "Chauliodus sloani"
+rarity_image = ExtResource("2_y3enf")
+profile_icon = ExtResource("1_3xcaa")
+selected_profile_icon = ExtResource("4_y3enf")
+real_image = ExtResource("2_3xcaa")
+image_credit = "https://oceanexplorer.noaa.gov"
+animal_type = "Fish"
+size = "35cm"
+depth = "200m - 4700m"
+habitat = "Twilight and Midnight Zones"
+diet = "Fish, Crustaceans "
+range = "Warm & temperate parts of all oceans"
+fun_facts = "[ul]
+Blue, green and yellow bioluminescent lights are present on the belly of the viperfish.
+The fish spends most their time staying still, but when it spots prey, it can unhinge its jaw up to 90° and expand its stomach.
+[/ul]"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

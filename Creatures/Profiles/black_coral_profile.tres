@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://cegdfetonsdp5"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_1c274"]
+[ext_resource type="Texture2D" uid="uid://dlg515edm6kkh" path="res://Assets/Creatures/Profiles/black_coral_icon.png" id="1_dfk8h"]
+[ext_resource type="Texture2D" uid="uid://2ve6jlc6dhkm" path="res://Assets/Creatures/Images/black_coral_image.png" id="2_3a1kd"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_aye1x"]
+[ext_resource type="Texture2D" uid="uid://bkf7p52krut6k" path="res://Assets/Creatures/Profiles/black_coral_icon_selected.png" id="4_aye1x"]
+
+[resource]
+script = ExtResource("1_1c274")
+name = "Black Coral"
+scientific_name = "Hexapathes bikofskii"
+rarity_image = ExtResource("2_aye1x")
+profile_icon = ExtResource("1_dfk8h")
+selected_profile_icon = ExtResource("4_aye1x")
+real_image = ExtResource("2_3a1kd")
+image_credit = "https://ocean.si.edu"
+animal_type = "Corals"
+size = "23cm"
+depth = "~639m"
+habitat = "Twilight Zone"
+diet = "Organic Particles"
+range = "The Coral Sea"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

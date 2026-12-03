@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://kl253o10q2tf"]
+
+[ext_resource type="Resource" uid="uid://2mvc31p8ghrh" path="res://Creatures/Profiles/bigfin_squid_profile.tres" id="1_8w018"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_ic6u0"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_wnsgd"]
+[ext_resource type="SpriteFrames" uid="uid://wp5jlj64h1jm" path="res://Creatures/Frames/fin_squid_frames.tres" id="3_8w018"]
+
+[resource]
+script = ExtResource("1_ic6u0")
+scene = ExtResource("1_wnsgd")
+sprite = ExtResource("3_8w018")
+speed = 2
+spawn_weight = 1
+profile = ExtResource("1_8w018")
+hitbox_size = Vector2(15, 40)
+despawn_timer = 100.0
+stop_timer = 10.0
+movement_terminate_timer = 35.0
+stop_oddity = 70
+RotateWhenMoving = false
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

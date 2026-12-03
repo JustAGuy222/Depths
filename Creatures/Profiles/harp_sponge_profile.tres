@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bd633so23jrr7"]
+
+[ext_resource type="Texture2D" uid="uid://dg346uks2r5lp" path="res://Assets/Creatures/Profiles/harp_sponge_icon.png" id="1_qbv8u"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_scg3i"]
+[ext_resource type="Texture2D" uid="uid://b1v5272y8uogm" path="res://Assets/Creatures/Images/harp_sponge_image.jpg" id="2_5m870"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_iknd5"]
+[ext_resource type="Texture2D" uid="uid://h30dvb50tgiv" path="res://Assets/Creatures/Profiles/harp_sponge_icon_selected.png" id="4_iknd5"]
+
+[resource]
+script = ExtResource("1_scg3i")
+name = "Harp Sponge"
+scientific_name = "Chondrocladia lyra"
+rarity_image = ExtResource("2_iknd5")
+profile_icon = ExtResource("1_qbv8u")
+selected_profile_icon = ExtResource("4_iknd5")
+real_image = ExtResource("2_5m870")
+image_credit = "https://www.mbari.org"
+animal_type = "Sponges"
+size = "60cm Across, 40cm Tall"
+depth = "3300m - 3500m"
+habitat = "Midnight Zone"
+diet = "Small Crustaceans"
+range = "Northeastern Pacific Ocean"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

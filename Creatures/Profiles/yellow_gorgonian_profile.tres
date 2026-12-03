@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://cqerv08rbg5oq"]
+
+[ext_resource type="Texture2D" uid="uid://byhd4jbl1amq3" path="res://Assets/Creatures/Profiles/yellow_gorgonian_icon.png" id="1_6f8qq"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_decv5"]
+[ext_resource type="Texture2D" uid="uid://g3lk7u0w6n8r" path="res://Assets/Creatures/Images/yellow_gorgonian_image.jpg" id="2_0vhxd"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_7yvme"]
+[ext_resource type="Texture2D" uid="uid://dlv8nhja35pp3" path="res://Assets/Creatures/Profiles/yellow_gorgonian_icon_selected.png" id="4_7yvme"]
+
+[resource]
+script = ExtResource("1_decv5")
+name = "Yellow Gorgonian"
+scientific_name = "Eunicella cavolini"
+rarity_image = ExtResource("2_7yvme")
+profile_icon = ExtResource("1_6f8qq")
+selected_profile_icon = ExtResource("4_7yvme")
+real_image = ExtResource("2_0vhxd")
+image_credit = "https://www.inaturalist.org"
+animal_type = "Corals"
+size = "50cm"
+depth = "10m - 150m or deeper"
+habitat = "Sunlight Zone & Upper Twilight Zone"
+diet = "Zooplankton"
+range = "Atlantic Ocean, Mediterranean Sea"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

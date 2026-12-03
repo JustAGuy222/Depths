@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cvds6inraq3yf"]
+
+[ext_resource type="Texture2D" uid="uid://ciiv03kaotedj" path="res://Assets/Creatures/black_seadevil.png" id="1_8b181"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3tlqu"]
+atlas = ExtResource("1_8b181")
+region = Rect2(0, 0, 23, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_71tyu"]
+atlas = ExtResource("1_8b181")
+region = Rect2(0, 0, 23, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66ri5"]
+atlas = ExtResource("1_8b181")
+region = Rect2(23, 0, 23, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xftcy"]
+atlas = ExtResource("1_8b181")
+region = Rect2(46, 0, 23, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dfutb"]
+atlas = ExtResource("1_8b181")
+region = Rect2(69, 0, 23, 20)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3tlqu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_71tyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66ri5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xftcy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dfutb")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 2.0
+}]

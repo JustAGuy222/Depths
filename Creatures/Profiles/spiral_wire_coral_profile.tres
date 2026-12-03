@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bfjpgju2cnsm6"]
+
+[ext_resource type="Texture2D" uid="uid://cfdqx4nhltkl4" path="res://Assets/Creatures/Profiles/spiral_wire_coral_icon.png" id="1_30fwr"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_yu27q"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_7aolr"]
+[ext_resource type="Texture2D" uid="uid://b4ql22yxb3dew" path="res://Assets/Creatures/Images/spiral_wire_coral_image.jpg" id="2_81t03"]
+[ext_resource type="Texture2D" uid="uid://cxwu8af5mhu28" path="res://Assets/Creatures/Profiles/spiral_wire_coral_icon_selected.png" id="4_7aolr"]
+
+[resource]
+script = ExtResource("1_yu27q")
+name = "Spiral Wire Coral"
+scientific_name = "Cirrhipathes spiralis"
+rarity_image = ExtResource("2_7aolr")
+profile_icon = ExtResource("1_30fwr")
+selected_profile_icon = ExtResource("4_7aolr")
+real_image = ExtResource("2_81t03")
+image_credit = "https://www.inaturalist.org"
+animal_type = "Corals"
+size = "300cm"
+depth = "15m - 475m"
+habitat = "Sunlight & Twilight Zones"
+diet = "Plankton"
+range = "Atlantic Ocean & Pacific Ocean"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

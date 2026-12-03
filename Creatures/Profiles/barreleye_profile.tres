@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bdfdhtpl4l3d8"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_cli0u"]
+[ext_resource type="Texture2D" uid="uid://bgjax0dwuf77y" path="res://Assets/Creatures/Profiles/barreleye_icon.png" id="1_f7kgd"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_6aykb"]
+[ext_resource type="Texture2D" uid="uid://b6hjm8yb6txqt" path="res://Assets/Creatures/Images/barreleye_image.jpg" id="2_wmdbb"]
+[ext_resource type="Texture2D" uid="uid://bl3wmc1hglfms" path="res://Assets/Creatures/Profiles/barreleye_icon_selected.png" id="4_6aykb"]
+
+[resource]
+script = ExtResource("1_cli0u")
+name = "Barreleye"
+scientific_name = "Macropinna microstoma"
+rarity_image = ExtResource("2_6aykb")
+profile_icon = ExtResource("1_f7kgd")
+selected_profile_icon = ExtResource("4_6aykb")
+real_image = ExtResource("2_wmdbb")
+image_credit = "https://www.mbari.org"
+animal_type = "Fish"
+size = "15cm"
+depth = "600m - 800m"
+habitat = "Twilight Zone"
+diet = "Zooplankton, Crustacean, Siphonophoress"
+range = "North Pacific Ocean"
+fun_facts = "[ul]
+Where the fishes eyes would usually be are actually where the nostrils are, and the actual eyes are in its transparent head.
+The fishes eyes can rotate to face its prey.
+It is suspected that Barreleys might steal food from siphonophores.
+[/ul]"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

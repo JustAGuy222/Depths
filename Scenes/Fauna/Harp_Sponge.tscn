@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bttv38q0hc8qh"]
+
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="1_i4x05"]
+[ext_resource type="Texture2D" uid="uid://vdgflbdn1j2l" path="res://Assets/Fauna/harp_sponge.png" id="3_iarn4"]
+[ext_resource type="Resource" uid="uid://bd633so23jrr7" path="res://Creatures/Profiles/harp_sponge_profile.tres" id="3_prdf5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(54, 27)
+
+[node name="HarpSponge" type="Node2D" unique_id=1282214151]
+position = Vector2(0, -8)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1066357679]
+texture_filter = 1
+position = Vector2(0, 1)
+texture = ExtResource("3_iarn4")
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("1_i4x05")]
+profile = ExtResource("3_prdf5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=796220540]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_ya6mu")

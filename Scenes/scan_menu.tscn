@@ -1,0 +1,433 @@
+[gd_scene format=3 uid="uid://bcyircs4yep4x"]
+
+[ext_resource type="Script" uid="uid://lpdsh1iaf7dm" path="res://Scripts/scan_menu.gd" id="1_avvov"]
+[ext_resource type="PackedScene" uid="uid://576hbqmwo4xr" path="res://Scenes/profile.tscn" id="2_la8ev"]
+[ext_resource type="FontFile" uid="uid://cmek41mownu3b" path="res://Assets/Fonts/editundo.ttf" id="3_ipg4k"]
+[ext_resource type="FontFile" uid="uid://bsyicn0b4cdy1" path="res://Assets/Fonts/MidnightLetters-Italic.ttf" id="4_be7uf"]
+[ext_resource type="FontFile" uid="uid://v704kla18jcj" path="res://Assets/Fonts/MidnightLetters-Regular.ttf" id="5_kqq7e"]
+[ext_resource type="Texture2D" uid="uid://b2cj6ealeuijr" path="res://Assets/Creatures/Images/black_seadevil_image.png" id="6_gcbdx"]
+[ext_resource type="Texture2D" uid="uid://c1fko0maxkgy5" path="res://Assets/GUI/scan_menu_background.png" id="7_ipg4k"]
+[ext_resource type="Texture2D" uid="uid://bfn6bm8gnwk30" path="res://Assets/GUI/nodatafound.png" id="8_be7uf"]
+[ext_resource type="Script" uid="uid://vbw0ip7u1pp2" path="res://Scripts/creature_counter.gd" id="9_kqq7e"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="10_sn5fb"]
+
+[sub_resource type="Animation" id="Animation_be7uf"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -648), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_kqq7e"]
+resource_name = "close"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.48296863, 1.000001),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -650)]
+}
+
+[sub_resource type="Animation" id="Animation_sn5fb"]
+resource_name = "open"
+length = 0.36666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(0.31864014, 1.0000005),
+"update": 0,
+"values": [Vector2(0, -608), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jucc8"]
+_data = {
+&"RESET": SubResource("Animation_be7uf"),
+&"close": SubResource("Animation_kqq7e"),
+&"open": SubResource("Animation_sn5fb")
+}
+
+[sub_resource type="Gradient" id="Gradient_sa1cv"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ya6mu"]
+gradient = SubResource("Gradient_sa1cv")
+fill_to = Vector2(1, 0.052901022)
+
+[node name="scan_menu" type="Control" unique_id=1010930835 node_paths=PackedStringArray("grid", "anim_player")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -648.0
+offset_bottom = -648.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_avvov")
+profile_scene = ExtResource("2_la8ev")
+grid = NodePath("ScrollContainer/GridContainer")
+anim_player = NodePath("AnimationPlayer")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=33194854]
+z_index = 1
+layout_mode = 0
+offset_left = 123.0
+offset_top = 66.0
+offset_right = 539.0
+offset_bottom = 593.0
+horizontal_scroll_mode = 0
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=1681528301]
+z_index = 6
+texture_filter = 1
+layout_mode = 2
+columns = 4
+
+[node name="Background" type="Sprite2D" parent="." unique_id=243093349]
+position = Vector2(580.99994, 324)
+scale = Vector2(8.475, 8.007467)
+texture = ExtResource("7_ipg4k")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1599142076]
+layout_mode = 0
+offset_left = 538.0
+offset_top = 40.0
+offset_right = 544.0
+offset_bottom = 596.0
+color = Color(0.25882354, 0.3254902, 0.39607844, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1121573463]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 593.0
+offset_right = 1030.0
+offset_bottom = 600.0
+color = Color(0.25882354, 0.3254902, 0.39607844, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1518092112]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 56.0
+offset_right = 538.0
+offset_bottom = 62.0
+color = Color(0.25882354, 0.3254902, 0.39607844, 1)
+
+[node name="DataNotFound" type="Sprite2D" parent="." unique_id=360228656]
+visible = false
+z_index = 10
+position = Vector2(581, 320.49997)
+scale = Vector2(8.472728, 8.014285)
+texture = ExtResource("8_be7uf")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=51878512]
+libraries/ = SubResource("AnimationLibrary_jucc8")
+
+[node name="CreatureCounter" type="Label" parent="." unique_id=1407728426]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 38.0
+offset_right = 176.0
+offset_bottom = 56.0
+theme_override_fonts/font = ExtResource("3_ipg4k")
+theme_override_font_sizes/font_size = 19
+text = "?/? "
+script = ExtResource("9_kqq7e")
+
+[node name="Info" type="ScrollContainer" parent="." unique_id=1606052081]
+z_index = 5
+layout_mode = 0
+offset_left = 539.0
+offset_top = 48.0
+offset_right = 1034.0
+offset_bottom = 591.0
+
+[node name="Assets" type="Control" parent="Info" unique_id=737068129]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ImageBG" type="ColorRect" parent="Info/Assets" unique_id=1280882022]
+layout_mode = 0
+offset_left = 6.0000153
+offset_top = 7.999999
+offset_right = 483.17352
+offset_bottom = 330.72202
+scale = Vector2(1.0038277, 1.0101573)
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Name" type="Label" parent="Info/Assets" unique_id=2146750651]
+unique_name_in_owner = true
+z_index = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 183.0
+offset_right = 134.0
+offset_bottom = 232.0
+theme_override_fonts/font = ExtResource("3_ipg4k")
+theme_override_font_sizes/font_size = 40
+text = "Name!"
+
+[node name="SName" type="RichTextLabel" parent="Info/Assets" unique_id=1243071573]
+unique_name_in_owner = true
+z_index = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 231.0
+offset_right = 289.0
+offset_bottom = 303.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_be7uf")
+text = "Scientific Name!"
+
+[node name="ImageCredit" type="RichTextLabel" parent="Info/Assets" unique_id=1559927584]
+unique_name_in_owner = true
+z_index = 2
+layout_mode = 0
+offset_left = 7.0
+offset_top = 322.0
+offset_right = 479.0
+offset_bottom = 333.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_be7uf")
+theme_override_font_sizes/normal_font_size = 10
+text = "Credit
+"
+scroll_active = false
+
+[node name="Gradiant" type="TextureRect" parent="Info/Assets" unique_id=1011882366]
+z_index = 1
+layout_mode = 0
+offset_left = 49.0
+offset_top = 13.0
+offset_right = 354.0
+offset_bottom = 335.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_ya6mu")
+
+[node name="TypeLabel" type="Label" parent="Info/Assets" unique_id=1761872083]
+z_index = 1
+layout_mode = 0
+offset_left = 14.0
+offset_top = 343.0
+offset_right = 171.0
+offset_bottom = 368.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("5_kqq7e")
+theme_override_font_sizes/font_size = 20
+text = "ANIMAL TYPE"
+
+[node name="Type" type="RichTextLabel" parent="Info/Assets" unique_id=1694915660]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 14.0
+offset_top = 367.0
+offset_right = 252.0
+offset_bottom = 423.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+text = "Type"
+
+[node name="SizeLabel" type="Label" parent="Info/Assets" unique_id=1146694984]
+z_index = 1
+layout_mode = 0
+offset_left = 12.0
+offset_top = 518.0
+offset_right = 75.0
+offset_bottom = 543.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("5_kqq7e")
+theme_override_font_sizes/font_size = 20
+text = "SIZE"
+
+[node name="Size" type="RichTextLabel" parent="Info/Assets" unique_id=1818020714]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 12.0
+offset_top = 542.0
+offset_right = 250.0
+offset_bottom = 612.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+text = "Size"
+
+[node name="DepthLabel" type="Label" parent="Info/Assets" unique_id=595334478]
+z_index = 1
+layout_mode = 0
+offset_left = 256.0
+offset_top = 520.0
+offset_right = 335.0
+offset_bottom = 545.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("5_kqq7e")
+theme_override_font_sizes/font_size = 20
+text = "DEPTH"
+
+[node name="Depth" type="RichTextLabel" parent="Info/Assets" unique_id=1719551247]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 256.0
+offset_top = 542.0
+offset_right = 496.0
+offset_bottom = 612.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+text = "Depth"
+
+[node name="HabitatLabel" type="Label" parent="Info/Assets" unique_id=804246493]
+z_index = 1
+layout_mode = 0
+offset_left = 258.0
+offset_top = 428.0
+offset_right = 363.0
+offset_bottom = 453.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("5_kqq7e")
+theme_override_font_sizes/font_size = 20
+text = "HABITAT"
+
+[node name="Habitat" type="RichTextLabel" parent="Info/Assets" unique_id=1882689457]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 259.0
+offset_top = 451.0
+offset_right = 488.0
+offset_bottom = 516.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+text = "Habitat"
+
+[node name="DietLabel" type="Label" parent="Info/Assets" unique_id=659324642]
+z_index = 1
+layout_mode = 0
+offset_left = 258.0
+offset_top = 343.0
+offset_right = 317.0
+offset_bottom = 368.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("5_kqq7e")
+theme_override_font_sizes/font_size = 20
+text = "DIET"
+
+[node name="Diet" type="RichTextLabel" parent="Info/Assets" unique_id=779993262]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 260.0
+offset_top = 367.0
+offset_right = 494.0
+offset_bottom = 423.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+text = "Diet"
+
+[node name="RangeLabel" type="Label" parent="Info/Assets" unique_id=1928767678]
+z_index = 1
+layout_mode = 0
+offset_left = 14.0
+offset_top = 428.0
+offset_right = 97.0
+offset_bottom = 453.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("5_kqq7e")
+theme_override_font_sizes/font_size = 20
+text = "RANGE"
+
+[node name="Range" type="RichTextLabel" parent="Info/Assets" unique_id=2086356279]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 14.0
+offset_top = 451.0
+offset_right = 252.0
+offset_bottom = 516.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+text = "Range"
+
+[node name="FunFactLabel" type="Label" parent="Info/Assets" unique_id=2070970778]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 12.0
+offset_top = 615.0
+offset_right = 126.0
+offset_bottom = 640.0
+theme_override_colors/font_color = Color(0.40392157, 0.70980394, 0.9372549, 1)
+theme_override_fonts/font = ExtResource("3_ipg4k")
+theme_override_font_sizes/font_size = 25
+text = "FUN FACTS"
+
+[node name="FunFacts" type="RichTextLabel" parent="Info/Assets" unique_id=1188907161]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -22.0
+offset_top = 640.0
+offset_right = 481.0
+offset_bottom = 949.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_ipg4k")
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "Fun facts :D"
+
+[node name="Image" type="TextureRect" parent="Info/Assets" unique_id=1294084256]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 51.0
+offset_top = 16.0
+offset_right = 473.0
+offset_bottom = 319.0
+mouse_filter = 2
+texture = ExtResource("6_gcbdx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ColorRect" type="ColorRect" parent="Info/Assets" unique_id=854456227]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 334.0
+offset_right = 485.0
+offset_bottom = 339.0
+mouse_filter = 2
+color = Color(0.25882354, 0.3254902, 0.39607844, 1)
+
+[node name="Rarity" type="TextureRect" parent="Info/Assets" unique_id=1097476323]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 0
+offset_left = 11.0
+offset_top = 14.0
+offset_right = 477.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("10_sn5fb")
+stretch_mode = 4

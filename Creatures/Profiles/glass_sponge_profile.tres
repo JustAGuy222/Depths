@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bjt7hrunbq82"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_1iyk7"]
+[ext_resource type="Texture2D" uid="uid://qryi0hmrfpl4" path="res://Assets/Creatures/Profiles/glass_sponge_icon.png" id="1_ledpi"]
+[ext_resource type="Texture2D" uid="uid://dtinxekapn3lh" path="res://Assets/Creatures/Images/glass_sponge_image.jpg" id="2_ds7m6"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_hlexs"]
+[ext_resource type="Texture2D" uid="uid://cu18fnbj67pdf" path="res://Assets/Creatures/Profiles/glass_sponge_icon_selected.png" id="4_hlexs"]
+
+[resource]
+script = ExtResource("1_1iyk7")
+name = "Venus' Flower Basket"
+scientific_name = "Euplectella aspergillum"
+rarity_image = ExtResource("2_hlexs")
+profile_icon = ExtResource("1_ledpi")
+selected_profile_icon = ExtResource("4_hlexs")
+real_image = ExtResource("2_ds7m6")
+image_credit = "https://oceanservice.noaa.gov"
+animal_type = "Sponges"
+size = "20cm"
+depth = "500m"
+habitat = "Twilight Zone"
+diet = "Bacteria & Plankton"
+range = "Pacific Ocean"
+fun_facts = "[ul]
+The Flower Baskets tissue is made of spicules, which are glass-like structures made of silica.
+The Flower Basket is part of a symbiotic relationship in which two small crustaceans, usually shrimp, will drift through the sponges tiny openings when they are young. Eventually, if the crustaceans become too large, they will become traped within the sponge, where they are safe from predators, and the sponge gets a constant cleaning crew. Often both a male and female crustacean will drift into the sponge, meaning they can breed and produce offspring who will drift away to another sponge.
+[/ul]"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

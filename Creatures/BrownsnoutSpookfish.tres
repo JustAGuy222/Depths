@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://b886v2oshqqjt"]
+
+[ext_resource type="SpriteFrames" uid="uid://cvmgmmd4bncn6" path="res://Creatures/EmmisiveFrames/brownsnout_spookfish_emmisive.tres" id="1_7pqi3"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_ilqs3"]
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="2_llaej"]
+[ext_resource type="Resource" uid="uid://bne3mfb3pwt7y" path="res://Creatures/Profiles/brownsnout_spookfish_profile.tres" id="2_ttnbv"]
+[ext_resource type="SpriteFrames" uid="uid://y7uxpupm775g" path="res://Creatures/Frames/brownsnout_spookfish_frames.tres" id="4_ttnbv"]
+
+[resource]
+script = ExtResource("1_ilqs3")
+scene = ExtResource("2_llaej")
+sprite = ExtResource("4_ttnbv")
+emmisive_sprite = ExtResource("1_7pqi3")
+speed = 6
+spawn_weight = 6
+profile = ExtResource("2_ttnbv")
+hitbox_size = Vector2(11, 2)
+despawn_timer = 70.0
+stop_timer = 20.0
+movement_terminate_timer = 20.0
+stop_oddity = 70
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

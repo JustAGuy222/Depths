@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://crja2pnt8fweh"]
+
+[ext_resource type="Texture2D" uid="uid://bj1bdpxbmo3r1" path="res://Assets/Creatures/Profiles/bamboo_coral_icon.png" id="1_ajbvg"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_iub60"]
+[ext_resource type="Texture2D" uid="uid://ddwqu46fohljq" path="res://Assets/Creatures/Images/bamboo_coral_image.jpg" id="2_4pxdg"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_vukr8"]
+[ext_resource type="Texture2D" uid="uid://ddkm66vjtu2wd" path="res://Assets/Creatures/Profiles/bamboo_coral_icon_selected.png" id="4_vukr8"]
+
+[resource]
+script = ExtResource("1_iub60")
+name = "Bamboo Coral"
+scientific_name = "Isidella tentaculum"
+rarity_image = ExtResource("2_vukr8")
+profile_icon = ExtResource("1_ajbvg")
+selected_profile_icon = ExtResource("4_vukr8")
+real_image = ExtResource("2_4pxdg")
+image_credit = "https://www.mbari.org"
+animal_type = "Corals"
+size = "1.5m - 9m"
+depth = "400m – 4850m"
+habitat = "Twilight, Midnight, & Abyssal Zones"
+diet = "Plankton, Organic Particles"
+range = "Pacific Ocean"
+fun_facts = "[ul]
+These corals could possibly live to be thousands of years old due to their slow growth.
+The base of the coral has tiny stinging cells for defense against predators.
+[/ul]"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://bl16njy7uasum"]
+
+[ext_resource type="SpriteFrames" uid="uid://bk45ccrme27qk" path="res://Creatures/Frames/unicumber_frames.tres" id="1_0skuk"]
+[ext_resource type="Resource" uid="uid://do1r2ensegint" path="res://Creatures/Profiles/unicumber_profile.tres" id="1_sor0x"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_v01hx"]
+[ext_resource type="PackedScene" uid="uid://dx685v02ytnaw" path="res://Scenes/Crustacean.tscn" id="3_tfp5s"]
+
+[resource]
+script = ExtResource("1_v01hx")
+scene = ExtResource("3_tfp5s")
+sprite = ExtResource("1_0skuk")
+speed = 3
+spawn_weight = 1
+profile = ExtResource("1_sor0x")
+hitbox_size = Vector2(6, 4)
+despawn_timer = 90.0
+stop_timer = 5.0
+crustacean_hitbox = Rect2(-12, 0, 24, 5)
+max_movement_distance = 5.0
+min_movement_distance = 10.0
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://db22ir7v443e3"]
+
+[ext_resource type="Texture2D" uid="uid://vgkfmht4dxr" path="res://Assets/Creatures/pink_vent_fish.png" id="1_x3jfn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1k1gs"]
+atlas = ExtResource("1_x3jfn")
+region = Rect2(0, 0, 40, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xpohp"]
+atlas = ExtResource("1_x3jfn")
+region = Rect2(0, 0, 40, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7u6i"]
+atlas = ExtResource("1_x3jfn")
+region = Rect2(40, 0, 40, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fbsi"]
+atlas = ExtResource("1_x3jfn")
+region = Rect2(80, 0, 40, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8pb6"]
+atlas = ExtResource("1_x3jfn")
+region = Rect2(120, 0, 40, 10)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1k1gs")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xpohp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7u6i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1fbsi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8pb6")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 2.0
+}]

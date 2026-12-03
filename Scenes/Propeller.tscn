@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c3ojqnjx8gias"]
+
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="1_s2njb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lcxqh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ncf0y"]
+size = Vector2(0, 0)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=122941456]
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=129775914]
+path_desired_distance = 0.1
+navigation_layers = 0
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=440491394]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_lcxqh")
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("1_s2njb")]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=1533583507]
+shape = SubResource("RectangleShape2D_ncf0y")
+
+[node name="Timers" type="Node2D" parent="." unique_id=1882641259]
+
+[node name="DespawnTimer" type="Timer" parent="Timers" unique_id=1038422010]
+
+[node name="PathfindingTerminateTimer" type="Timer" parent="Timers" unique_id=930278395]
+
+[node name="StopTimer" type="Timer" parent="Timers" unique_id=209707976]

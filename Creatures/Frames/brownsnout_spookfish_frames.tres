@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://y7uxpupm775g"]
+
+[ext_resource type="Texture2D" uid="uid://dd3rgj1vu3e5r" path="res://Assets/Creatures/brownsnout_spookfish.png" id="2_v3sbg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8uo8l"]
+atlas = ExtResource("2_v3sbg")
+region = Rect2(48, 0, 24, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v722q"]
+atlas = ExtResource("2_v3sbg")
+region = Rect2(0, 0, 24, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54dmb"]
+atlas = ExtResource("2_v3sbg")
+region = Rect2(24, 0, 24, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4fa5o"]
+atlas = ExtResource("2_v3sbg")
+region = Rect2(48, 0, 24, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcvpl"]
+atlas = ExtResource("2_v3sbg")
+region = Rect2(72, 0, 24, 8)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8uo8l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v722q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54dmb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4fa5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fcvpl")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://dy4nfhsuwl3k2"]
+
+[ext_resource type="Texture2D" uid="uid://bres8qhkh0x8s" path="res://Assets/Creatures/Profiles/scaly_foot_gastropod_icon.png" id="1_3ysp5"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_y68fn"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_uy3fv"]
+[ext_resource type="Texture2D" uid="uid://qbs0otiu18y5" path="res://Assets/Creatures/Images/scaly_foot_gastropod_image.png" id="2_x6lp2"]
+[ext_resource type="Texture2D" uid="uid://lv8l8wmpgmia" path="res://Assets/Creatures/Profiles/scaly_foot_gastropod_icon_selected.png" id="4_uy3fv"]
+
+[resource]
+script = ExtResource("1_y68fn")
+name = "Scaly-Foot Gastropod"
+scientific_name = "Chrysomallon squamiferum"
+rarity_image = ExtResource("2_uy3fv")
+profile_icon = ExtResource("1_3ysp5")
+selected_profile_icon = ExtResource("4_uy3fv")
+real_image = ExtResource("2_x6lp2")
+image_credit = "https://www.inaturalist.org"
+animal_type = "Mollusc"
+size = "5cm"
+depth = "2400m - 2900m"
+habitat = "Midnight Zone"
+diet = "Chemosynthesis"
+range = "Indian Ocean"
+fun_facts = "[ul]
+The Scaly-Foot Gastropod has one of the largest heart size relative to its own size in the animal kingdom."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

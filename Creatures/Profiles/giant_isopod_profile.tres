@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://cfkav714ghpe5"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_2jehv"]
+[ext_resource type="Texture2D" uid="uid://cmuuqgx73o3gd" path="res://Assets/Creatures/Profiles/giant_isopod_icon.png" id="1_61bm3"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_5ae2e"]
+[ext_resource type="Texture2D" uid="uid://03yvtj05pjcn" path="res://Assets/Creatures/Images/giant_isopod_image.jpg" id="3_dbf0c"]
+[ext_resource type="Texture2D" uid="uid://cvaecpk1d3dkm" path="res://Assets/Creatures/Profiles/giant_isopod_icon_selected.png" id="5_o6700"]
+
+[resource]
+script = ExtResource("1_2jehv")
+name = "Giant Isopod"
+scientific_name = "Bathynomus giganteus"
+rarity_image = ExtResource("2_5ae2e")
+profile_icon = ExtResource("1_61bm3")
+selected_profile_icon = ExtResource("5_o6700")
+real_image = ExtResource("3_dbf0c")
+image_credit = "https://www.montereybayaquarium.org"
+animal_type = "Crustaceans"
+size = "Up to 40cm"
+depth = "170m - 2100m"
+habitat = "Twilight, Midnight, & Abyssal Zones"
+diet = "Marine Snow, Fish, & Crabs"
+range = "Indo-Pacific & Atlantic Oceans"
+fun_facts = "[ul]
+Giant Isopods are closely related to Roly-Polies, or Pill Bugs, meaning they can also curl up to protect themselves.
+Giant Isopods are the largest isopods on Earth."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

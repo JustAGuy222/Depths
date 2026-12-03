@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c05t3u7eiiev2"]
+
+[ext_resource type="Texture2D" uid="uid://s3ha750uir4f" path="res://Assets/Creatures/oarfish.png" id="1_73300"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7l5yd"]
+atlas = ExtResource("1_73300")
+region = Rect2(0, 0, 17, 109)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d0is5"]
+atlas = ExtResource("1_73300")
+region = Rect2(0, 0, 17, 109)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxbb4"]
+atlas = ExtResource("1_73300")
+region = Rect2(17, 0, 17, 109)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1uu6"]
+atlas = ExtResource("1_73300")
+region = Rect2(34, 0, 17, 109)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7l5yd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d0is5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxbb4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e1uu6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxbb4")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

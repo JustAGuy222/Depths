@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dsrt2e0p5xjmd"]
+
+[ext_resource type="Texture2D" uid="uid://dte6c3v08pfia" path="res://Assets/Creatures/Emmisive/seadevil_emmisive.png" id="1_2qdud"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2qdud")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2qdud")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 5.0
+}]

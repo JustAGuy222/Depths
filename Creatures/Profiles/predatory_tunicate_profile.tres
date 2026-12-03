@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://crjv7nawa2kf3"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_03544"]
+[ext_resource type="Texture2D" uid="uid://cilms50sfble3" path="res://Assets/Creatures/Profiles/predatory_tunicate_icon.png" id="1_q4wxl"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_h4jk4"]
+[ext_resource type="Texture2D" uid="uid://ijrbclrwmx83" path="res://Assets/Creatures/Images/predatory_tunicate_image.jpg" id="2_meimt"]
+[ext_resource type="Texture2D" uid="uid://dunu6ucsgut0e" path="res://Assets/Creatures/Profiles/predatory_tunicate_icon_selected.png" id="4_h4jk4"]
+
+[resource]
+script = ExtResource("1_03544")
+name = "Predatory Tunicate"
+scientific_name = "Megalodicopia spp."
+rarity_image = ExtResource("2_h4jk4")
+profile_icon = ExtResource("1_q4wxl")
+selected_profile_icon = ExtResource("4_h4jk4")
+real_image = ExtResource("2_meimt")
+image_credit = "https://www.mbari.org"
+animal_type = "Tunicates"
+size = "26cm"
+depth = "200m - 3900m"
+habitat = "Twilight & Midnight Zones"
+diet = "Plankton & Organic Particles"
+range = "North Pacific Ocean"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

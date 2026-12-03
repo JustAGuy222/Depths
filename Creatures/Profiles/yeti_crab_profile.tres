@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://dg30vclhqjagn"]
+
+[ext_resource type="Texture2D" uid="uid://c5jhrxuriomej" path="res://Assets/Creatures/Profiles/yeti_crab_icon.png" id="1_gd4hy"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_unilp"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_dj36j"]
+[ext_resource type="Texture2D" uid="uid://07pi1123ebe6" path="res://Assets/Creatures/Images/yeti_crab_image.png" id="2_og0vo"]
+[ext_resource type="Texture2D" uid="uid://dhvnx3ap4sivn" path="res://Assets/Creatures/Profiles/yeti_crab_icon_selected.png" id="4_dj36j"]
+
+[resource]
+script = ExtResource("1_unilp")
+name = "Yeti Crab"
+scientific_name = "Kiwa hirsuta"
+rarity_image = ExtResource("2_dj36j")
+profile_icon = ExtResource("1_gd4hy")
+selected_profile_icon = ExtResource("4_dj36j")
+real_image = ExtResource("2_og0vo")
+image_credit = "https://whatsinaname.hmnh.harvard.edu"
+animal_type = "Crustaceans"
+size = "15cm"
+depth = "2200m"
+habitat = "Midnight Zone"
+diet = "Epibiotic Bacteria"
+range = "South Pacific Ocean"
+fun_facts = "[ul]
+The Yeti Crab is not an actual crab, just a subject of carcinization.
+The \"hairs\" on the Yeti Crab contain filamentous bacteria that detoxifies posionous material from the water through chemosynthesis.
+Observations have shown social behaviour from the Yeti Crabs."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

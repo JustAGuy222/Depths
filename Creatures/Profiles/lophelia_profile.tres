@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://dfr5rbjuua1mf"]
+
+[ext_resource type="Texture2D" uid="uid://hqyh313nua18" path="res://Assets/Creatures/Profiles/lophelia_pertusa_icon.png" id="1_10neo"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_tmvjm"]
+[ext_resource type="Texture2D" uid="uid://dn7te8mrfpbxd" path="res://Assets/Creatures/Images/lophelia_image.jpg" id="2_rq7dg"]
+[ext_resource type="Texture2D" uid="uid://ddsg1ai56arvt" path="res://Assets/GUI/RarityDisplays/uncommon_rarity.png" id="2_umai8"]
+[ext_resource type="Texture2D" uid="uid://tlqhrrpuknly" path="res://Assets/Creatures/Profiles/lophelia_pertusa_icon_selected.png" id="4_umai8"]
+
+[resource]
+script = ExtResource("1_tmvjm")
+name = "Lophelia"
+scientific_name = "Lophelia pertusa"
+rarity_image = ExtResource("2_umai8")
+profile_icon = ExtResource("1_10neo")
+selected_profile_icon = ExtResource("4_umai8")
+real_image = ExtResource("2_rq7dg")
+image_credit = "https://www.fisheries.noaa.gov"
+animal_type = "Corals"
+size = "Up to 35m"
+depth = "200m-1000m"
+habitat = "Twilight Zone"
+diet = "Plankton"
+range = "North Atlantic Ocean, Caribbean Sea & Alboran Sea"
+fun_facts = "[ul]
+Lophelia pertusa is the only know species in the genus Lophelia
+Some reefs constructed of Lophelia are tens of thousands of years old, with many individuals being at least a thousand years old."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

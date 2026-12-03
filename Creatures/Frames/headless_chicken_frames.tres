@@ -1,0 +1,54 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cevpgigoos208"]
+
+[ext_resource type="Texture2D" uid="uid://c4gbssu54yrqe" path="res://Assets/Creatures/headless_chicken.png" id="1_0hqyw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qny8c"]
+atlas = ExtResource("1_0hqyw")
+region = Rect2(0, 0, 10, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d0tmv"]
+atlas = ExtResource("1_0hqyw")
+region = Rect2(0, 0, 10, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0n6i"]
+atlas = ExtResource("1_0hqyw")
+region = Rect2(10, 0, 10, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3d6f"]
+atlas = ExtResource("1_0hqyw")
+region = Rect2(20, 0, 10, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_geg5e"]
+atlas = ExtResource("1_0hqyw")
+region = Rect2(30, 0, 10, 13)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qny8c")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d0tmv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0n6i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t3d6f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_geg5e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d0tmv")
+}],
+"loop": 0,
+"name": &"swim",
+"speed": 8.0
+}]

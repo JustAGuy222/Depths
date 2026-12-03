@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://bb0dq7qvufuyv"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_p2b8w"]
+[ext_resource type="Texture2D" uid="uid://ctqvvydibedvk" path="res://Assets/Creatures/Profiles/bubblegum_coral_icon.png" id="1_u5ikp"]
+[ext_resource type="Texture2D" uid="uid://db4hxds4on3ov" path="res://Assets/Creatures/Images/bubblegum_coral_image.jpg" id="2_k7gkf"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_nvn7y"]
+[ext_resource type="Texture2D" uid="uid://bdqf0xe83n6ts" path="res://Assets/Creatures/Profiles/bubblegum_coral_icon_selected.png" id="4_nvn7y"]
+
+[resource]
+script = ExtResource("1_p2b8w")
+name = "Bubblegum Coral"
+scientific_name = "Paragorgia arborea"
+rarity_image = ExtResource("2_nvn7y")
+profile_icon = ExtResource("1_u5ikp")
+selected_profile_icon = ExtResource("4_nvn7y")
+real_image = ExtResource("2_k7gkf")
+image_credit = "https://www.mbari.org"
+animal_type = "Corals"
+size = "3m"
+depth = "50m – 1800m"
+habitat = "Sunlight & Twilight Zones"
+diet = "Plankton & Organic Debris"
+range = "Worldwide (Except Tropical Waters)"
+fun_facts = "[ul]
+These corals could possibly live to be thousands of years old due to their slow growth."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

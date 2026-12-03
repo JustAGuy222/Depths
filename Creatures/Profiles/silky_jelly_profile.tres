@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://b850fw8m7c1n2"]
+
+[ext_resource type="Texture2D" uid="uid://61330e2libo5" path="res://Assets/Creatures/Profiles/silky_jelly_icon.png" id="1_rfm5s"]
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_tiqd6"]
+[ext_resource type="Texture2D" uid="uid://dgl52inw2xsgf" path="res://Assets/Creatures/Images/silky_jelly_image.jpg" id="2_trauc"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_uqtkl"]
+[ext_resource type="Texture2D" uid="uid://l33tmx5kwoej" path="res://Assets/Creatures/Profiles/silky_jelly_icon_selected.png" id="4_uqtkl"]
+
+[resource]
+script = ExtResource("1_tiqd6")
+name = "Silky Jelly"
+scientific_name = "Colobonema sericeum"
+rarity_image = ExtResource("2_uqtkl")
+profile_icon = ExtResource("1_rfm5s")
+selected_profile_icon = ExtResource("4_uqtkl")
+real_image = ExtResource("2_trauc")
+image_credit = "https://www.mbari.org"
+animal_type = "Jellies"
+size = "4.5cm"
+depth = "200m-700m"
+habitat = "Twilight Zone"
+diet = "Small Crustaceans, Jellies & Fish"
+range = "Pacific, Atlantic & Indian Oceans"
+fun_facts = "[ul]
+Silky Jellies use their bioluminescence to scare off predators.
+Silky Jellies are one of the fastest swimming Jellies.
+Silky Jellies may be able to regrow lost tentacles, but this has not been proven."
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

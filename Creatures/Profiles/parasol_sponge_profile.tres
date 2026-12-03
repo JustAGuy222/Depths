@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CreatureProfile" format=3 uid="uid://rbr0lt45wjg3"]
+
+[ext_resource type="Script" uid="uid://cwfwkk3yeqp4a" path="res://Scripts/Resources/creature_profile.gd" id="1_5g372"]
+[ext_resource type="Texture2D" uid="uid://cmchk7o0oowv6" path="res://Assets/Creatures/Profiles/parasol_sponge_icon.png" id="1_sepal"]
+[ext_resource type="Texture2D" uid="uid://bvg5g3iviefsr" path="res://Assets/Creatures/Images/parasol_sponge_image.jpg" id="2_as18p"]
+[ext_resource type="Texture2D" uid="uid://cdlsxfyd2fkho" path="res://Assets/GUI/RarityDisplays/common_rarity.png" id="2_at5k7"]
+[ext_resource type="Texture2D" uid="uid://c7c1hf2nn72wt" path="res://Assets/Creatures/Profiles/parasol_sponge_icon_selected.png" id="4_at5k7"]
+
+[resource]
+script = ExtResource("1_5g372")
+name = "Parasol Sponge"
+scientific_name = "Cladorhiza mexicana"
+rarity_image = ExtResource("2_at5k7")
+profile_icon = ExtResource("1_sepal")
+selected_profile_icon = ExtResource("4_at5k7")
+real_image = ExtResource("2_as18p")
+image_credit = "https://www.mbari.org"
+animal_type = "Sponges"
+size = "20cm"
+depth = "2500m - 4100m"
+habitat = "Midnight & Abyssal Zones"
+diet = "Small Crustaceans"
+range = "Pacific Ocean"
+metadata/_custom_type_script = "uid://cwfwkk3yeqp4a"

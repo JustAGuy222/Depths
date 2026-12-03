@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://4blexwp4hv6q"]
+
+[ext_resource type="Texture2D" uid="uid://cbfvfiimey5ms" path="res://Assets/Creatures/giant_isopod.png" id="1_4vrkb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vrkb"]
+atlas = ExtResource("1_4vrkb")
+region = Rect2(0, 0, 28, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4h46t"]
+atlas = ExtResource("1_4vrkb")
+region = Rect2(28, 0, 28, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pt8xw"]
+atlas = ExtResource("1_4vrkb")
+region = Rect2(56, 0, 28, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0c2vh"]
+atlas = ExtResource("1_4vrkb")
+region = Rect2(0, 0, 28, 10)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4vrkb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4h46t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4vrkb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pt8xw")
+}],
+"loop": 1,
+"name": &"Walking",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0c2vh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

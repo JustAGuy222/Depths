@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://diyr1xbme3yu1"]
+
+[ext_resource type="Texture2D" uid="uid://cl2xn470y5hmc" path="res://Assets/Fauna/lophelia_pertusa.png" id="1_7mpf3"]
+[ext_resource type="PackedScene" uid="uid://ds3m2vudxkl5i" path="res://Scenes/scan_body.tscn" id="2_pc5re"]
+[ext_resource type="Resource" uid="uid://dfr5rbjuua1mf" path="res://Creatures/Profiles/lophelia_profile.tres" id="3_7mpf3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya6mu"]
+size = Vector2(12, 9)
+
+[node name="lophelia_pertusa" type="Node2D" unique_id=621444576]
+position = Vector2(0, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=998450043]
+position = Vector2(0, 0.5)
+texture = ExtResource("1_7mpf3")
+
+[node name="ScanBody" parent="." unique_id=1043754530 instance=ExtResource("2_pc5re")]
+profile = ExtResource("3_7mpf3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScanBody" unique_id=593970287]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_ya6mu")

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Creature" format=3 uid="uid://crdhsje76gm6t"]
+
+[ext_resource type="PackedScene" uid="uid://dsvvan5m4u7c1" path="res://Scenes/Fish.tscn" id="1_7yiss"]
+[ext_resource type="Script" uid="uid://qr6fsu8vf624" path="res://Scripts/Resources/creature.gd" id="1_lsj8m"]
+[ext_resource type="Resource" uid="uid://cfaivv82sedkb" path="res://Creatures/Profiles/pink_vent_fish_profile.tres" id="1_xsfl0"]
+[ext_resource type="SpriteFrames" uid="uid://db22ir7v443e3" path="res://Creatures/Frames/pink_vent_fish_frames.tres" id="3_xsfl0"]
+
+[resource]
+script = ExtResource("1_lsj8m")
+scene = ExtResource("1_7yiss")
+sprite = ExtResource("3_xsfl0")
+speed = 4
+spawn_weight = 15
+profile = ExtResource("1_xsfl0")
+hitbox_size = Vector2(18, 3)
+despawn_timer = 60.0
+stop_timer = 50.0
+movement_terminate_timer = 30.0
+stop_oddity = 90
+metadata/_custom_type_script = "uid://qr6fsu8vf624"

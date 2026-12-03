@@ -1,0 +1,44 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bh3hwxxlas8v0"]
+
+[ext_resource type="Texture2D" uid="uid://d2i1uvebqt1xh" path="res://Assets/Creatures/Emmisive/silky_jelly_emmisive.png" id="1_qaxxf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_csxmu"]
+atlas = ExtResource("1_qaxxf")
+region = Rect2(0, 0, 16, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ajvc"]
+atlas = ExtResource("1_qaxxf")
+region = Rect2(16, 0, 16, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66n0p"]
+atlas = ExtResource("1_qaxxf")
+region = Rect2(32, 0, 16, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qaxxf"]
+atlas = ExtResource("1_qaxxf")
+region = Rect2(0, 0, 16, 11)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_csxmu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ajvc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66n0p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaxxf")
+}],
+"loop": 0,
+"name": &"swim",
+"speed": 8.0
+}]
