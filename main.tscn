@@ -52,7 +52,7 @@
 [ext_resource type="Resource" uid="uid://cxs5rerfaruu1" path="res://Creatures/YetiCrab.tres" id="33_0rl1p"]
 [ext_resource type="Resource" uid="uid://bbxwrx7ckiipq" path="res://Creatures/GiantSeaSpider.tres" id="45_0n3wm"]
 [ext_resource type="Texture2D" uid="uid://07lavf2whiqm" path="res://Assets/UI/mobile/joystick_background.png" id="50_6iyjs"]
-[ext_resource type="Script" uid="uid://dlh4mu4dmlwn0" path="res://show_mobile_controls.gd" id="50_uit24"]
+[ext_resource type="Script" uid="uid://dlh4mu4dmlwn0" path="res://Scripts/show_mobile_controls.gd" id="50_uit24"]
 [ext_resource type="Texture2D" uid="uid://xi5x81fi83qy" path="res://Assets/UI/mobile/joystick.png" id="51_4w656"]
 [ext_resource type="Texture2D" uid="uid://blelu5517f4jn" path="res://Assets/UI/mobile/joystick_selected.png" id="52_e71vb"]
 [ext_resource type="Texture2D" uid="uid://ddkqcepgsroxs" path="res://Assets/UI/mobile/scan_menu_button.png" id="53_vke2r"]
